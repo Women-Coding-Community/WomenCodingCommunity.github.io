@@ -20,6 +20,7 @@
 @import "partners";
 @import "timeline";
 @import "verify";
+@import "variables";
 
 .network svg:hover {
   fill: $primary-50 !important;
@@ -45,4 +46,28 @@
   text-align: justify;
   text-justify: inter-word;
   word-spacing: -0.05em;
+}
+
+.tooltip-inner {
+  background-color: $blue-40;
+}
+
+.bs-tooltip-top .arrow::before,
+.bs-tooltip-auto[x-placement^="top"] .arrow::before {
+  border-top-color: $blue-40;
+}
+
+.bs-tooltip-bottom .arrow::before,
+.bs-tooltip-auto[x-placement^="bottom"] .arrow::before {
+  border-bottom-color: $blue-40;
+}
+
+.bs-tooltip-left .arrow::before,
+.bs-tooltip-auto[x-placement^="left"] .arrow::before {
+  border-left-color: $blue-40;
+}
+
+.bs-tooltip-right .arrow::before,
+.bs-tooltip-auto[x-placement^="right"] .arrow::before {
+  border-right-color: $blue-40;
 }
