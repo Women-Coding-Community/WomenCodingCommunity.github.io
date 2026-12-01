@@ -4,7 +4,7 @@
 
 2) `download_image.py`: downloads image for each mentor from a specified URL and saves in `assets/images/mentors`. It uses data from `samples/mentors.xlsx` sheetname `Mentors Images`.
 
-3) `meetup_import.py`: imports new upcoming events from the WCC MeetUp page using the iCal feed: https://www.meetup.com/women-coding-community/events/ical/
+3) `events_import.py`: imports events from the WCC Luma calendar using its iCal feed: https://api.lu.ma/ics/get?entity=calendar&id=cal-4v8EWQxKVHcq5Ch
 
 4) `automation_create_mentor_spreadsheets.py`: creates spreadhseets for each longterm mentor with filenames like `WCC - Long Term - MentorName.xlsx`. All the files are saved in a folder named `Long Term Mentors`. It uses the data from `Mentorship Programme long-term Registration Form for Mentees (Responses).xlsx` sheetname `Revised Mentees`as input.
 
@@ -63,23 +63,28 @@ You can then run:
 sh run_download_automation.sh
 ```
 
-#### C) `meetup_import.py`
-**Before running the script, make sure** to download the most recent iCal feed using [this link](https://www.meetup.com/women-coding-community/events/ical/).
-
-Place the downloaded `.ics` file inside the `tools/files` folder and make sure it is renamed to `meetup.ics`.
-
-Afterwards, run the command below:
+#### C) `events_import.py`
+Create and activate a Python 3.12 virtual environment, then install the dependencies (first time only):
 ```shell
-sh run_meetup_import.sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+From the `tools` directory, with the virtual environment activated, run the importer to download the latest events and update the events data file:
+```shell
+bash run_events_import.sh
 ```
 
 ##### C2) Tests
 
-Run the tests by running the following command from within the virtual environment `python -m pytest test/meetup_import_test.py` to ensure the correct dependencies are installed.
-To activate the virtual environment: `source myenv\bin\activate`
+Run the tests from the `tools` directory with the virtual environment activated:
+```shell
+python -m pytest tests/events_import_test.py
+```
 
 **Note:** 
-- New data will be appended to [`events.yml`](../_data/events.yml). Verify that all events details are formatted correctly, manually update if needed.
+- The importer merges Luma events into [`events.yml`](../_data/events.yml). Verify that all event details are formatted correctly and manually update if needed.
 
 ### How to Execute on Windows
 
@@ -123,6 +128,3 @@ Hence, to run the GHA workflow, you only need to provide:
   - the month value (e.g 9 for September)
 
 For more information on the GC service account configurations, you can read the [README](blog_automation/README.md) in the blog automation folder.
-
-
-

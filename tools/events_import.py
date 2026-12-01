@@ -1,14 +1,19 @@
 import logging
-from enum import Enum
+import re
+import unicodedata
+from zoneinfo import ZoneInfo
 from typing import Optional, Union
 
-import re
 import requests
 import yaml
-import unicodedata
-from bs4 import BeautifulSoup, Tag
+from bs4 import BeautifulSoup
 from pydantic import BaseModel
 from ics import Calendar
+
+LUMA_ICAL_URL = "https://api.lu.ma/ics/get?entity=calendar&id=cal-4v8EWQxKVHcq5Ch"
+LUMA_ICAL_FILE = "files/luma.ics"
+LONDON_TIMEZONE = ZoneInfo("Europe/London")
+DEFAULT_EVENT_IMAGE = "/assets/images/events/default.jpg"
 
 # Banner paths
 CODING_CLUB_BANNER = "/assets/images/events/event-coding-club-3.jpg"
@@ -50,15 +55,15 @@ def to_quoted_str(data: str) -> Union[QuotedString, NoQuoteString]:
 
 # ----- Models ------
 class Image(BaseModel):
-    path: str = "/assets/images/events/default.jpg"
+    path: str = DEFAULT_EVENT_IMAGE
     alt: str = "Square poster of event"
 
 class WebLink(BaseModel):
     path: Optional[str]
-    title: str = "View meetup event"
+    title: str = "View event"
     target: str = "_target"
 
-class MeetupEvent(BaseModel):
+class WCCEvent(BaseModel):
     title: str
     description: str
     category_style: Optional[str] = "tech-talk"
@@ -87,6 +92,7 @@ def get_hosts_and_speakers(event_desc: str) -> tuple[str, str]:
     hosts = []
     cohosts = []
     speakers = []
+    hosted_by_hosts = []
 
     text = event_desc.replace('\\', '')
     lines = text.splitlines()
@@ -108,12 +114,23 @@ def get_hosts_and_speakers(event_desc: str) -> tuple[str, str]:
                 cohosts.append(cohost_name)
             continue
 
+        hosted_by_match = re.match(r'Hosted by\s+(.+)', line, re.IGNORECASE)
+        if hosted_by_match:
+            host_name = clean_name(hosted_by_match.group(1))
+            if host_name:
+                hosted_by_hosts.append(host_name)
+            continue
+
         speaker_match = re.match(r'\**(Guest Presenter|Speaker):\**\s*(.+)', line, re.IGNORECASE)
         if speaker_match:
             speaker_name = clean_name(speaker_match.group(2))
             if speaker_name:
                 speakers.append(speaker_name)
             continue
+
+    # Only use "Hosted by" hosts if no explicit hosts or cohosts are found
+    if not hosts and not cohosts:
+        hosts = hosted_by_hosts
 
     speaker = ', '.join(speakers)
     host = ""
@@ -157,67 +174,91 @@ def get_formatted_event_description(event_desc: str) -> str:
     
     return description.strip()
 
-# ------ Scrape a single Meetup event page to extract the main image URL ------
+# ------ Scrape a Luma event page to extract the main image URL ------
 def get_event_image_url(url: str) -> str:
-    response = requests.get(url)
+    if not url:
+        return DEFAULT_EVENT_IMAGE
+
+    try:
+        response = requests.get(url, timeout=30)
+        response.raise_for_status()
+    except requests.RequestException as error:
+        logging.warning("Could not retrieve event image from %s: %s", url, error)
+        return DEFAULT_EVENT_IMAGE
+
     soup = BeautifulSoup(response.content, "html.parser")
-
-    # Look for the Open Graph image tag first (most reliable)
     og_image = soup.find("meta", property="og:image")
-    if og_image:
-        return og_image.get("content")
+    if og_image and og_image.get("content"):
+        return og_image["content"]
 
-    # Fallback
     img_tag = soup.find("img")
-    if img_tag:
-        image_url = img_tag.get("src")
-    
-    return image_url
+    if img_tag and img_tag.get("src"):
+        return img_tag["src"]
+
+    return DEFAULT_EVENT_IMAGE
 
 
-# --- Main logic using downloaded iCal file ---
-def get_upcoming_meetups_from_ical_file(ical_path: str) -> list[MeetupEvent]:
+# --- Main logic using a downloaded Luma iCal feed ---
+def get_upcoming_events_from_ical_file(ical_path: str) -> list[WCCEvent]:
     with open(ical_path, "r", encoding="utf-8") as f:
         calendar = Calendar(f.read())
 
-    upcoming_meetups: list[MeetupEvent] = []
+    upcoming_events: list[WCCEvent] = []
 
     for event in calendar.events:
         title = event.name
         date_obj = event.begin.datetime
+        if date_obj.tzinfo is None:
+            date_obj = date_obj.replace(tzinfo=LONDON_TIMEZONE)
+        date_obj = date_obj.astimezone(LONDON_TIMEZONE)
         expiration = date_obj.strftime("%Y%m%d")
         date = date_obj.strftime("%a, %b %d, %Y").upper()
-        time = event.begin.datetime.strftime("%I:%M %p %Z")
-        url = event.url or ""
+        time = date_obj.strftime("%I:%M %p %Z")
         uid = event.uid
 
         full_description = (event.description or "").strip()
+        url_match = re.search(r"https?://(?:www\.)?luma\.com/\S+", full_description)
+        url = event.url or (url_match.group(0).rstrip(r"\.,;") if url_match else "")
 
         host, speaker = get_hosts_and_speakers(full_description)
-        description = get_formatted_event_description(full_description)
+        description_source = re.sub(
+            r"(?im)^Get up-to-date information at:\s*https?://\S+\s*$",
+            "",
+            full_description,
+        )
+        description_source = re.sub(
+            r"(?ims)^Address:\s*.*?(?=^Hosted by\b|\Z)",
+            "",
+            description_source,
+        ).strip()
+        description_source = re.sub(r"(?im)^Hosted by\s+.+$", "", description_source).strip()
+        description = get_formatted_event_description(description_source)
+        if not description:
+            description = f"Join us for {title}."
         image_url = get_event_image_url(url)
 
         # Categorize event type
         category_style = "tech-talk"
         category_name = "Tech Talk"
-        if "coding club" in description.lower():
+        event_text = f"{title} {description}".lower()
+        if "coding club" in event_text:
             category_style = "coding-club"
             category_name = "Coding Club"
-        elif "writing club" in description.lower():
+        elif "writing club" in event_text:
             category_style = "writing-club"
             category_name = "Writing Club"
-        elif "book club" in title.lower():
+        elif "book club" in event_text:
             category_style = "book-club"
             category_name = "Book Club"
-        elif "career club" in title.lower():
+        elif "career club" in event_text:
             category_style = "career-club"
             category_name = "Career Club"
-        elif "career talk" in description.lower():
+        elif "career talk" in event_text:
             category_style = "career-talk"
             category_name = "Career Talk"
 
-        upcoming_meetups.append(
-            MeetupEvent(
+        upcoming_events.append(
+            WCCEvent(
                 title=title,
                 description=description.replace("\n", " "),
                 category_style=category_style,
@@ -227,18 +268,16 @@ def get_upcoming_meetups_from_ical_file(ical_path: str) -> list[MeetupEvent]:
                 expiration=expiration,
                 host=host,
                 speaker=speaker,
-                image=Image(path=image_url, alt="WCC Meetup event image"),
+                image=Image(path=image_url, alt="WCC event image"),
                 link=WebLink(path=url),
                 uid=uid,
             )
         )
-    return upcoming_meetups
+    return upcoming_events
 
 # --- Processing and output ---
 def build_event_uid_from_title_and_date(title: str, date: str) -> str:
-    # This is only necessary for some past events that were missing UIDs
-    # Going forward we should have UIDs for all events from the iCal feed so this is just a fallback
-    # (uid is a required field in MeetupEvent)
+    # This is only necessary for existing events that were missing UIDs.
     normalized_title = "_".join((title or "").split()).replace(",", "").replace("&", "").lower()
     normalized_date = "_".join((date or "").split()).replace(",", "").lower()
     return f"{normalized_title}_{normalized_date}"
@@ -250,20 +289,20 @@ def add_missing_uid_fields_for_past_events(events: list[dict]) -> list[dict]:
             event["uid"] = build_event_uid_from_title_and_date(event.get("title", ""), event.get("expiration", event.get("date", "")))
     return events
 
-def process_meetup_data(meetup: MeetupEvent) -> dict:
-    meetup["title"] = to_literal_str(meetup["title"])
-    meetup["description"] = to_literal_str(meetup["description"])
-    meetup["expiration"] = QuotedString(meetup["expiration"])
-    meetup["uid"] = to_quoted_str(meetup["uid"])
-    meetup["host"] = QuotedString(meetup.get("host", ""))
-    meetup["speaker"] = QuotedString(meetup.get("speaker", ""))
+def process_event_data(event: dict) -> dict:
+    event["title"] = to_literal_str(event["title"])
+    event["description"] = to_literal_str(event["description"])
+    event["expiration"] = QuotedString(event["expiration"])
+    event["uid"] = to_quoted_str(event["uid"])
+    event["host"] = QuotedString(event.get("host", ""))
+    event["speaker"] = QuotedString(event.get("speaker", ""))
         
-    if meetup.get("image"):
-        meetup["image"]["path"] = to_quoted_str(meetup["image"]["path"])
-        meetup["image"]["alt"] = to_quoted_str(meetup["image"]["alt"])
-    if meetup.get("link") and meetup["link"].get("title"):
-        meetup["link"]["title"] = to_quoted_str(meetup["link"]["title"])
-    return meetup
+    if event.get("image"):
+        event["image"]["path"] = to_quoted_str(event["image"]["path"])
+        event["image"]["alt"] = to_quoted_str(event["image"]["alt"])
+    if event.get("link") and event["link"].get("title"):
+        event["link"]["title"] = to_quoted_str(event["link"]["title"])
+    return event
 
 # --- Get existing events in yml file ----
 def load_existing_events_from_file(file_path):
@@ -288,12 +327,12 @@ def append_events_to_yaml_file(file_path, data):
         logging.error(f"Error appending new events to file '{file_path}': {e}")
         raise
 
-def get_event_key(event: Union[MeetupEvent, dict]) -> str:
+def get_event_key(event: Union[WCCEvent, dict]) -> str:
     if isinstance(event, dict):
         return event.get("uid") or build_event_uid_from_title_and_date(event.get("title", ""), event.get("date", ""))
     return event.uid
 
-def add_upcoming_events_to_existing_events(upcoming_events: list[MeetupEvent], existing_events: list[dict]) -> list[dict]:
+def add_upcoming_events_to_existing_events(upcoming_events: list[WCCEvent], existing_events: list[dict]) -> list[dict]:
     """Merges upcoming events with existing events, removes duplicates based on UID, and sorts by expiration date (upcoming events first)."""
     from datetime import datetime
 
@@ -326,7 +365,7 @@ def write_all_events_to_yaml_file(file_path, all_events: list[dict]):
         with open(file_path, "w") as file:
             for event in all_events:
                 file.write("\n")
-                file.write(yaml.dump([process_meetup_data(event)], sort_keys=False, width=2000))
+                file.write(yaml.dump([process_event_data(event)], sort_keys=False, width=2000))
     except (IOError, yaml.YAMLError) as e:
         logging.error(f"Error writing events to file '{file_path}': {e}")
         raise
@@ -335,11 +374,11 @@ def write_all_events_to_yaml_file(file_path, all_events: list[dict]):
 def fetch_events():
     logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 
-    ical_file_path = "files/meetup.ics"
+    ical_file_path = LUMA_ICAL_FILE
     yml_file_path = "../_data/events.yml"
 
-    logging.info("Params: iCal URL: %s yml: %s", ical_file_path, yml_file_path)
-    upcoming_events = get_upcoming_meetups_from_ical_file(ical_file_path)
+    logging.info("Params: Luma iCal file: %s yml: %s", ical_file_path, yml_file_path)
+    upcoming_events = get_upcoming_events_from_ical_file(ical_file_path)
     existing_events = load_existing_events_from_file(yml_file_path)
     all_events = add_upcoming_events_to_existing_events(upcoming_events, existing_events)
 
