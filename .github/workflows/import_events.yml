@@ -1,4 +1,4 @@
-name: Import Meetup Events
+name: Import WCC Events
 
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
     - cron: '0 6 * * *' # every day at 6am GMT
 
 jobs:
-  import-meetup:
+  import-wcc-events:
     if: github.repository == 'Women-Coding-Community/WomenCodingCommunity.github.io' 
     runs-on: ubuntu-latest
 
@@ -19,11 +19,6 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Download iCal file
-        run: |
-          mkdir -p tools/files
-          curl -L "https://www.meetup.com/women-coding-community/events/ical/" -o tools/files/meetup.ics
-          
       - name: Cache pip
         uses: actions/cache@v4
         with:
@@ -33,26 +28,26 @@ jobs:
                 ${{ runner.os }}-pip-
 
       - name: Install dependencies
+        working-directory: tools
         run: |
-            python -m pip install --upgrade pip
-            pip install -r tools/requirements.txt
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
 
-      - name: Run Meetup import script
-        run: |
-            cd tools
-            python meetup_import.py
+      - name: Run events import script
+        working-directory: tools
+        run: bash run_events_import.sh
 
       - name: Create or Update Pull Request
         id: create-pr
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GHA_ACTIONS_ALLOW_TOKEN }} # @khairahscorner to renew
-          commit-message: "Automated import of Meetup events"
-          branch: "automation/import-meetup-events"
+          commit-message: "Import new events"
+          branch: "automation/import-wcc-events"
           team-reviewers: "Women-Coding-Community/leaders"
-          title: "Automated import of Meetup events"
+          title: "[WCC Bot] Automated import of new WCC events"
           body: |
-            This PR was created automatically by a GitHub Action to import upcoming Meetup events.
+            This PR was created automatically by a GitHub Action to import events from the WCC Luma calendar.
             Only `_data/events.yml` should be updated.
           labels: "automation, auto-approve"
 

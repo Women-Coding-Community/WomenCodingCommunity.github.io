@@ -1,1 +1,1 @@
-Place the `meetup.ics` file in this folder
+The Luma calendar feed is downloaded in this folder as `luma.ics` by `run_events_import.sh`.
