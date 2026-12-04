@@ -2106,6 +2106,26 @@
       youtube: https://youtu.be/K6Vr4oMHuEI
 
 - title: |
+    Java Bootcamp: Vibe Coding with AI Agents & MCP
+  description: |
+    Join us for Java Bootcamp: Vibe Coding with AI Agents & MCP.
+  category_style: tech-talk
+  uid: "evt-A7rB2kZAY5QTo6U@events.lu.ma"
+  category_name: Tech Talk
+  date: THU, MAR 12, 2026
+  expiration: "20260312"
+  host: "Women Coding Community & Encode Club"
+  speaker: ""
+  time: 07:00 PM GMT
+  image:
+    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/w0/73fbfefc-3dec-4270-ba4b-2db03acd373d.png"
+    alt: WCC event image
+  link:
+    path: https://luma.com/yk3zfodr
+    title: View event
+    target: _target
+
+- title: |
     Java Bootcamp: The Grand Finale Hack Hour
   description: |
     The Women Coding Community (WCC) is wrapping up our Java Fullstack Bootcamp with a high-energy, hands-on Hack Hour session.
@@ -2657,6 +2677,24 @@
     title: View meetup event
     target: _target
 
+- title: "\U0001F384 Christmas Coding Challenge 2026: Kick-Off Call\n"
+  description: "Join us for \U0001F384 Christmas Coding Challenge 2026: Kick-Off Call.\n"
+  category_style: tech-talk
+  uid: "evt-49rN1zraaF1C5vc@events.lu.ma"
+  category_name: Tech Talk
+  date: MON, NOV 30, 2026
+  expiration: "20261130"
+  host: "Women Coding Community & 3 others"
+  speaker: ""
+  time: 08:00 PM GMT
+  image:
+    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p3/f57118cb-40b4-464d-bfcb-e863c25375f7.png"
+    alt: WCC event image
+  link:
+    path: https://luma.com/iripdumd
+    title: View event
+    target: _target
+
 - title: |
     Book Club: Foundations for Keeping AI Responsible
   description: |
@@ -2675,4 +2713,24 @@
   link:
     path: https://www.meetup.com/women-coding-community/events/317439289/
     title: View meetup event
+    target: _target
+
+- title: |
+    Book Club: Foundations for Keeping AI Responsible
+  description: |
+    Join us for Book Club: Foundations for Keeping AI Responsible.
+  category_style: book-club
+  uid: "evt-sJrBM8iKfD4dtmH@events.lu.ma"
+  category_name: Book Club
+  date: MON, JAN 25, 2027
+  expiration: "20270125"
+  host: "Women Coding Community & 3 others"
+  speaker: ""
+  time: 07:00 PM GMT
+  image:
+    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/h0/4852d3df-575b-42e5-b7ca-c60ada15e9f1.png"
+    alt: WCC event image
+  link:
+    path: https://luma.com/lb11er6l
+    title: View event
     target: _target
