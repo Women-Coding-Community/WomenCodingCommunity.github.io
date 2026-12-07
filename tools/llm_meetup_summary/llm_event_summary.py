@@ -67,7 +67,7 @@ def _format_events_as_markdown(events):
             f"Description: {event['description']}\n\n"
             f"Date: {event['date']}\n\n"
             f"Time: {event['time']}\n\n"
-            f"Meetup Link: {event['link'].get('path', 'N/A')}\n\n"
+            f"Event Link: {event['link'].get('path', 'N/A')}\n\n"
         )
     return formatted
 
@@ -117,7 +117,7 @@ practices.
 
 Now summarise the following upcoming events:
 
-# Upcoming Meetup Events
+# Upcoming Events
 {formatted_events}
     """
 
@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
     print('Enter main function')
 
-    parser = argparse.ArgumentParser(description="Summarise upcoming Meetup events and post to Slack.")
+    parser = argparse.ArgumentParser(description="Summarise upcoming events and post to Slack.")
     parser.add_argument(
         "--channel",
         choices=["test-meetup-summaries", "events"],

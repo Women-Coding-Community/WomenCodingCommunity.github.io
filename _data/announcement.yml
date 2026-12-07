@@ -32,7 +32,7 @@
   date: "2025"
   expiration: "20250222"
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/a/c/2/event_526003714.webp"
+    path: "/assets/images/events/past/event_526003714.webp"
     alt: event image banner
   link:
     path: /events

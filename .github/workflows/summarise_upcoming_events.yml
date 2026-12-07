@@ -1,4 +1,4 @@
-name: Summarise Upcoming Meetup Events
+name: Summarise Upcoming Events
 
 on:
   workflow_dispatch:
