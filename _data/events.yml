@@ -17,7 +17,7 @@
 
 - title: Speaking Club
   description: |
-    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!  The format: 5 minutes per talk The application form: apply to give a talk following the link  Schedule speakers:   "Women Coding Community: Introduction" Irina Kamalova  "Becoming 2.
+    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!
   category_style: tech-talk
   uid: "speaking_club_20240605"
   category_name: Tech Talk
@@ -70,7 +70,7 @@
 
 - title: "\U0001F31F Launch Event: Unlocking IT Careers with Women Coding Community! \U0001F31F\n"
   description: |
-    The Women Coding Community is thrilled to invite you to a special day dedicated to honoring the achievements and contributions of women in engineering! This event promises to be an inspiring and empowering experience for all.
+    The Women Coding Community is thrilled to invite you to a special day dedicated to honoring the achievements and contributions of women in engineering! This event promises to be an inspiring and empowering experience for all. Lightning Talks: Dive into captivating presentations delivered by accomplished women leaders in engineering. Gain insights into their journeys, successes, and innovative projects.
   category_style: tech-talk
   uid: "\U0001F31F_launch_event:_unlocking_it_careers_with_women_coding_community!_\U0001F31F_20240619"
   category_name: Tech Talk
@@ -86,7 +86,7 @@
 - title: |
     Book Club: The Pragmatic Programmer (continued!)
   description: |
-    In last month's bookclub, we had a lively discussion of the first few chapters of the Pragmatic Programmer, including the DRY (Don't Repeat Yourself) principle.
+    In last month's bookclub, we had a lively discussion of the first few chapters of the Pragmatic Programmer, including the DRY (Don't Repeat Yourself) principle. Join us for a discussion of the second part of this essential guide to writing clear and maintainable code.
   category_style: book-club
   uid: "book_club:_the_pragmatic_programmer_(continued!)_20240627"
   category_name: Book Club
@@ -177,7 +177,7 @@
 
 - title: Speaking Club
   description: |
-    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!  The format: 5 minutes per talk The application form: apply to give a talk following the link   About Women Coding Community Empowering women in their tech careers through education, mentorship, community building, and career services is our mission.
+    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!
   category_style: tech-talk
   uid: "speaking_club_20240718"
   category_name: Tech Talk
@@ -212,7 +212,7 @@
 
 - title: |
     Book Club: Head First Design Patterns
-  description: "\"What\u2019s so special about design patterns?  At any given moment, someone struggles with the same software design problems you have.\n"
+  description: "\"What\u2019s so special about design patterns? At any given moment, someone struggles with the same software design problems you have. And, chances are, someone else has already solved your problem. This edition of Head First Design Patterns\u2014now updated for Java 8\u2014shows you the tried-and-true, road-tested patterns used by developers to create functional, elegant, reusable, and flexible software.\n"
   category_style: book-club
   uid: "book_club:_head_first_design_patterns_20240725"
   category_name: Book Club
@@ -248,7 +248,7 @@
 
 - title: Coding Club with Women Coding Community
   description: |
-    We are excited to announce our first Coding Club session as a part of Women Coding Community!  Learn Python 101  In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
+    We are excited to announce our first Coding Club session as a part of Women Coding Community! In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
   category_style: coding-club
   uid: "coding_club_with_women_coding_community_20240801"
   category_name: Coding Club
@@ -304,7 +304,7 @@
 - title: |
     Book Club: Head First Design Patterns - continued!
   description: |
-    In last month's bookclub, we discussed the SOLID principles of object-oriented design, as well as the Strategy and the Observer Pattern.
+    In last month's bookclub, we discussed the SOLID principles of object-oriented design, as well as the Strategy and the Observer Pattern. Join us for a discussion of the remaining patterns and principles outlined in Head First Design Patterns!
   category_style: book-club
   uid: "book_club:_head_first_design_patterns_-_continued!_20240829"
   category_name: Book Club
@@ -406,7 +406,7 @@
 
 - title: Testing NextJS applications
   description: |
-    Join Women Coding Community for the upcoming Tech Talk!  This event will provide an overview of testing strategies for NextJSReact application and giving useful insights and hands-on examples to get a better understanding of the topic.
+    Join Women Coding Community for the upcoming Tech Talk! This event will provide an overview of testing strategies for NextJS/React application and giving useful insights and hands-on examples to get a better understanding of the topic.
   category_style: tech-talk
   uid: "testing_nextjs_applications_20240923"
   category_name: Tech Talk
@@ -446,7 +446,7 @@
 - title: |
     Book Club: Mindset
   description: |
-    "After decades of research, world-renowned Stanford University psychologist Carol S.
+    "After decades of research, world-renowned Stanford University psychologist Carol S. Dweck, Ph.D., discovered a simple but groundbreaking idea: the power of mindset. In this brilliant book, she shows how success in school, work, sports, the arts, and almost every area of human endeavor can be dramatically influenced by how we think about our talents and abilities.
   category_style: book-club
   uid: "book_club:_mindset_20240926"
   category_name: Book Club
@@ -558,7 +558,7 @@
 
 - title: Design Patterns Course
   description: |
-    Join Women Coding Community for our next session on design patterns! Design Patterns Course In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book.
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
   category_style: tech-talk
   uid: "design_patterns_course_20241023"
   category_name: Tech Talk
@@ -632,7 +632,7 @@
 
 - title: Design Patterns Course
   description: |
-    Join Women Coding Community for our next session on design patterns! Design Patterns Course In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book.
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
   category_style: tech-talk
   uid: "design_patterns_course_20241030"
   category_name: Tech Talk
@@ -690,7 +690,7 @@
 
 - title: Coding Club with Women Coding Community
   description: |
-    We are excited to announce our next Coding Club session as a part of Women Coding Community!  Learn Python 101  In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
+    We are excited to announce our next Coding Club session as a part of Women Coding Community! In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
   category_style: coding-club
   uid: "coding_club_with_women_coding_community_20241107"
   category_name: Coding Club
@@ -728,7 +728,7 @@
 
 - title: Design Patterns Course
   description: |
-    Join Women Coding Community for our next session on design patterns! Design Patterns Course In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book.
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
   category_style: tech-talk
   uid: "design_patterns_course_20241113"
   category_name: Tech Talk
@@ -746,8 +746,7 @@
     target: _blank
 
 - title: Breaking Barriers and Finding Opportunities
-  description: |
-    Join the Women Coding Community for an insightful and empowering panel discussion on the Breaking Barriers and Finding Opportunities, where our panelists share insights on overcoming challenges and seizing opportunities in the tech industry.
+  description: "Join the Women Coding Community for an insightful and empowering panel discussion on the Breaking Barriers and Finding Opportunities, where our panelists share insights on overcoming challenges and seizing opportunities in the tech industry. Whether you\u2019re considering a career in tech or seeking direction, this discussion will motivate and inspire your journey forward.\n"
   category_style: tech-talk
   uid: "breaking_barriers_and_finding_opportunities_20241114"
   category_name: Tech Talk
@@ -767,7 +766,7 @@
 - title: |
     Workshop: Machine Learning with Kedro
   description: |
-    Kedro is an open-source Python framework designed to help data scientists and engineers create reproducible, maintainable, and modular data pipelines.
+    Kedro is an open-source Python framework designed to help data scientists and engineers create reproducible, maintainable, and modular data pipelines. By incorporating software engineering best practices, Kedro enables the development of production-ready code from the start.
   category_style: tech-talk
   uid: "workshop:_machine_learning_with_kedro_20241118"
   category_name: Tech Talk
@@ -787,7 +786,7 @@
 - title: |
     Cloud Career Journeys: Platform Engineering
   description: |
-    Join Women Coding Community for another session in our exciting series on exploring cloud careers featuring expert speakers who are excelling in various cloud-based roles.
+    Join Women Coding Community for another session in our exciting series on exploring cloud careers featuring expert speakers who are excelling in various cloud-based roles. This session is on Platform Engineering and you will gain a general overview and valuable insights into the role, including practical tips, expert advice, and key resources for those looking to transition.
   category_style: tech-talk
   uid: "cloud_career_journeys:_platform_engineering_20241119"
   category_name: Tech Talk
@@ -860,7 +859,7 @@
 - title: |
     Coding Club Python : Mastering NumPy - Session 1
   description: |
-    Mastering NumPy - A 2-Session Course  Dive into the world of data manipulation and scientific computing with our 2-session course on NumPy, the cornerstone of Python data analysis.
+    Mastering NumPy - A 2-Session Course Dive into the world of data manipulation and scientific computing with our 2-session course on NumPy, the cornerstone of Python data analysis. We'll take you step-by-step through the basics and advanced features of NumPy, enabling you to efficiently handle large datasets.
   category_style: coding-club
   uid: "coding_club_python_:_mastering_numpy_-_session_1_20241128"
   category_name: Coding Club
@@ -914,7 +913,7 @@
 - title: |
     Coding Club Python : Mastering NumPy - Session 2
   description: |
-    In the second session of the  Mastering NumPy - A 2-Session Course we delve deeper into the advanced features of NumPy.
+    In the second session of the Mastering NumPy - A 2-Session Course we delve deeper into the advanced features of NumPy. This session is designed to enhance your skills and enable you to perform complex data manipulations with ease. What You'll Learn in Session 2: Compare and Search - Learn to perform logical operations on arrays and efficiently locate specific values, making data retrieval easy.
   category_style: coding-club
   uid: "coding_club_python_:_mastering_numpy_-_session_2_20241205"
   category_name: Coding Club
@@ -968,7 +967,7 @@
 
 - title: The Role of Statistics in Machine Learning
   description: |
-    From identifying fraud to forecasting consumer behaviour, machine learning has changed the way we tackle challenging issues.
+    From identifying fraud to forecasting consumer behaviour, machine learning has changed the way we tackle challenging issues. However, at the core of every successful machine learning model lies a set of essential statistical concepts. This session will explore the importance of having a solid understanding of statistics before diving into machine learning.
   category_style: tech-talk
   uid: "the_role_of_statistics_in_machine_learning_20241216"
   category_name: Tech Talk
@@ -1006,7 +1005,7 @@
 
 - title: Design Patterns Course Completion
   description: |
-    Join us for the grand finale of our Design Patterns Course!   Let's celebrate the completion of this incredible learning journey together.
+    Join us for the grand finale of our Design Patterns Course! Let's celebrate the completion of this incredible learning journey together. Welcome and Opening Remarks: Reflect on our journey and kick off the celebration. Course Highlights & Recap: Relive the key moments and achievements of the course. Recognitions & Awards: Celebrate the standout contributions and milestones of our participants.
   category_style: tech-talk
   uid: "design_patterns_course_completion_20250115"
   category_name: Tech Talk
@@ -1025,7 +1024,7 @@
 
 - title: |
     Celebrating Success : 2024 Achievements
-  description: "Join us for a grand celebration of the incredible achievements of 2024!   We\u2019ll award mentors and mentees with certificates for their hard work, reflect on the success of our Mentorship Programme, applaud volunteers for their contributions to the various events, and celebrate the creativity from our Xmas Coding Challenge.\n"
+  description: "Join us for a grand celebration of the incredible achievements of 2024! We\u2019ll award mentors and mentees with certificates for their hard work, reflect on the success of our Mentorship Programme, applaud volunteers for their contributions to the various events, and celebrate the creativity from our Xmas Coding Challenge.\n"
   category_style: tech-talk
   uid: "celebrating_success_:_2024_achievements_20250128"
   category_name: Tech Talk
@@ -1044,7 +1043,7 @@
 
 - title: "From Algorithms to Action: The Technology Driving Amazon\u2019s Supply Chain\n"
   description: |
-    Ever wonder how Amazon manages its supply chain?  Join us to uncover the technology and innovation behind the scenes in our tech talk, "From Algorithms to Action: The Technology Driving Supply Chain" presented by three expert speakers from Amazon's Supply Chain team.
+    Ever wonder how Amazon manages its supply chain? Join us to uncover the technology and innovation behind the scenes in our tech talk, "From Algorithms to Action: The Technology Driving Supply Chain" presented by three expert speakers from Amazon's Supply Chain team. Following this, gain invaluable insights from two career-focused talks designed to empower your professional journey.
   category_style: tech-talk
   uid: "from_algorithms_to_action:_the_technology_driving_amazon\u2019s_supply_chain_20250129"
   category_name: Tech Talk
@@ -1060,7 +1059,7 @@
 - title: |
     Coding Club Python : Data with Pandas - Session 1
   description: |
-    Unlock the power of data analysis with Pandas, one of Python's most versatile libraries! This study group is designed for beginners and intermediate Python users who want to deepen their data skills.
+    Unlock the power of data analysis with Pandas, one of Python's most versatile libraries! This study group is designed for beginners and intermediate Python users who want to deepen their data skills. Together, we'll tackle the "Gateway to Pandas" course from JetBrains Academy in 4 interactive and practical sessions. Join us to learn, collaborate, and apply your knowledge to real-world data challenges.
   category_style: coding-club
   uid: "coding_club_python_:_data_with_pandas_-_session_1_20250130"
   category_name: Coding Club
@@ -1157,8 +1156,7 @@
   uid: "coding_club_python_:_data_with_pandas_-_session_3_20250227"
 
 - title: Women's Day Special SQL Challenge Launch Event
-  description: |
-    Join the Ultimate 6-Week SQL Challenge and Master Your Skills!  Are you ready to level up your SQL skills and prepare for technical interviews? Join our 6-week SQL Challenge, this is the launch event where you will get to know everything about the 6-weeks challenge, how to register and how to progress.
+  description: "Join the Ultimate 6-Week SQL Challenge and Master Your Skills! Are you ready to level up your SQL skills and prepare for technical interviews? Join our 6-week SQL Challenge, this is the launch event where you will get to know everything about the 6-weeks challenge, how to register and how to progress. What\u2019s in it for you?\n"
   category_style: tech-talk
   uid: "women's_day_special_sql_challenge_launch_event_20250304"
   category_name: Tech Talk
@@ -1271,7 +1269,7 @@
 
 - title: |
     Designing for Everyone: How Accessibility makes you a better developer
-  description: "Accessibility isn\u2019t just about making the web usable for people with disabilitiesit actually makes everything better."
+  description: "Accessibility isn\u2019t just about making the web usable for people with disabilities\u2014it actually makes everything better. Better code, better design, better experiences for everyone. In this talk, I\u2019ll dive into why accessibility should be a core part of the development from the start and how small, simple changes can have a huge impact.\n"
   category_style: tech-talk
   uid: "designing_for_everyone:_how_accessibility_makes_you_a_better_developer_20250402"
   category_name: Tech Talk
@@ -1291,7 +1289,7 @@
 - title: |
     Writing Club: Learning about technical writing and why it matters
   description: |
-    Dear Community, the upcoming Writing Club session is one of the most exciting ones to date! Join us to learn about technical writing!  Technical writing is a crucial skill in the tech industry, bridging the gap between complex information and clear, accessible communication.
+    Dear Community, the upcoming Writing Club session is one of the most exciting ones to date! Join us to learn about technical writing! Technical writing is a crucial skill in the tech industry, bridging the gap between complex information and clear, accessible communication.
   category_style: writing-club
   uid: "writing_club:_learning_about_technical_writing_and_why_it_matters_20250403"
   category_name: Writing Club
@@ -1381,7 +1379,7 @@
   uid: "sql_challenge_completion_-_celebration_event_20250430"
 
 - title: "\U0001F525 Learn LLM Engineering Together with Women Coding Community! \U0001F525\n"
-  description: 12 weeks   6 topics   50 hours of learning   1 final project  Women Coding Community is excited to invite you to join our upcoming Study Group for the Large Language Model Engineering Essentials Cohort  originally organised by Nebius AI.
+  description: "12 weeks | 6 topics | 50+ hours of learning | 1 final project Women Coding Community is excited to invite you to join our upcoming Study Group for the \u201CLarge Language Model Engineering Essentials\u201D Cohort \u2014 originally organised by Nebius AI. We\u2019re joining their program together so we can learn, share, and stay motivated as a community! Check out their online course.\n"
   category_style: tech-talk
   uid: "\U0001F525_learn_llm_engineering_together_with_women_coding_community!_\U0001F525_20250507"
   category_name: Tech Talk
@@ -1400,8 +1398,7 @@
 
 - title: |
     Book Club: Atomic Habits
-  description: |
-    About the Book "No matter your goals, Atomic Habits offers a proven framework for improvingevery day.
+  description: "\"No matter your goals, Atomic Habits offers a proven framework for improving\u2014every day.\n"
   category_style: book-club
   uid: "book_club:_atomic_habits_20250512"
   category_name: Book Club
@@ -1417,7 +1414,7 @@
 - title: |
     Recruiter Secrets: Get Noticed, Get Hired, and Build Lasting Career Connections
   description: |
-    Upcoming Career Club Session   Ever wondered what recruiters really look for in candidates? Want to stop getting ghosted and start getting headhunted?  Join us for an exclusive insider session with Katelin, a seasoned recruiter who will share real-world insights from the hiring frontline.
+    Ever wondered what recruiters really look for in candidates? Want to stop getting ghosted and start getting headhunted? Join us for an exclusive insider session with Katelin, a seasoned recruiter who will share real-world insights from the hiring frontline. Whether you're actively job-hunting or planning your next career move, this session will empower you with practical strategies to stand out and stay connected.
   category_style: career-club
   uid: "recruiter_secrets:_get_noticed_get_hired_and_build_lasting_career_connections_20250522"
   category_name: Career Club
@@ -1457,7 +1454,8 @@
   uid: "tdd_fundamentals__javascript_testing_tools_20250524"
 
 - title: "How to create app designs users can\u2019t stop sharing"
-  description: Find out what makes certain app features go viral while others fall flat.
+  description: |
+    Find out what makes certain app features go viral while others fall flat. Learn how Strava and Spotify Wrapped use personal data storytelling, strategic visual cues, and interactive elements to trigger real emotions and drive viral sharing. This session cuts through generic advice to deliver actionable insights for creating app experiences that spark organic growth.
   category_style: tech-talk
   uid: "how_to_create_app_designs_users_can\u2019t_stop_sharing_20250526"
   category_name: Tech Talk
@@ -1472,7 +1470,7 @@
 
 - title: |
     Crush Your Tech Career Goals + Celebrate 1 Year with WCC!
-  description: "We're Turning 1  Come Celebrate With Us!   It\u2019s been an amazing year of growth, empowerment, and building a strong tech community  and we\u2019re just getting started! To mark our 1-year anniversary, we\u2019re bringing you something truly special: an exclusive in-person session with Pawel Hajdan, former Tech Lead at Google and a seasoned engineering leader with a proven track record of building scalable systems and mentoring high-impact teams.\n"
+  description: "We're Turning 1 \u2013 Come Celebrate With Us! It\u2019s been an amazing year of growth, empowerment, and building a strong tech community \u2014 and we\u2019re just getting started!\n"
   category_style: tech-talk
   uid: "crush_your_tech_career_goals_+_celebrate_1_year_with_wcc!_20250529"
   category_name: Tech Talk
@@ -1513,7 +1511,7 @@
 
 - title: LeetCode Summer Bootcamp Launch
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp_launch_20250531"
   category_name: Tech Talk
@@ -1532,7 +1530,7 @@
 
 - title: System Design Study Group Launch
   description: |
-    Ready to ace System Design Interviews?   Starting: Sunday 1 June 2025  Time: 6PM BST (Every Sunday 60-minute sessions)  The Women Coding Community invites you to an empowering weekly System Design Study Group! This is your chance to master scalable system design, crack interviews at top tech companies, and grow alongside a like-minded, supportive group of women in tech.
+    Ready to ace System Design Interviews? The Women Coding Community invites you to an empowering weekly System Design Study Group! This is your chance to master scalable system design, crack interviews at top tech companies, and grow alongside a like-minded, supportive group of women in tech. Spots are limited! RSVP NOW!
   category_style: tech-talk
   uid: "system_design_study_group_launch_20250601"
   category_name: Tech Talk
@@ -1573,7 +1571,7 @@
 
 - title: LeetCode Summer Bootcamp Week 1
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp_week_1_20250607"
   category_name: Tech Talk
@@ -1609,7 +1607,7 @@
   uid: "defining_system_requirements_\u2014_a_system_design_deep_dive_(part_1_of_2)_20250609"
 
 - title: "\U0001F525 Learn LLM Engineering Together (5th session) with Women Coding Community  \U0001F525\n"
-  description: 12 week   6 topics   50 hours of learning   1 final project  Fill up Form to get notification of the event.
+  description: "12 week | 6 topics | 50+ hours of learning | 1 final project Women Coding Community invites you to the fifth session of our Study Group for the \u201CLarge Language Model Engineering Essentials\u201D Cohort by Nebius AI. We\u2019re learning and growing together as a community! What\u2019s in store? This study group is designed to support you wherever you are in the \"Large Language Model Engineering Essentials\" program.\n"
   category_style: tech-talk
   uid: "\U0001F525_learn_llm_engineering_together_(5th_session)_with_women_coding_community_\U0001F525_20250610"
   category_name: Tech Talk
@@ -1650,7 +1648,7 @@
 
 - title: LeetCode Summer Bootcamp Week 2
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp_week_2_20250614"
   category_name: Tech Talk
@@ -1707,8 +1705,7 @@
 
 - title: |
     Availability, Consistency & the CAP Theorem
-  description: |
-    Event Title: Availability, Consistency  the CAP Theorem   Event Description:  Designing resilient distributed systems starts with mastering the core trade-offs between Consistency, Availability, and Partition Tolerance.
+  description: "Designing resilient distributed systems starts with mastering the core trade-offs between Consistency, Availability, and Partition Tolerance. In this hands-on session, we\u2019ll break down the CAP Theorem, explore real-world CP vs AP system designs, and dive into consistency and availability patterns every engineer should understand.\n"
   category_style: tech-talk
   uid: "availability_consistency__the_cap_theorem_20250622"
   category_name: Tech Talk
@@ -1727,7 +1724,7 @@
 
 - title: LeetCode Summer Bootcamp Week 4
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp_week_4_20250628"
   category_name: Tech Talk
@@ -1747,7 +1744,7 @@
 - title: |
     Smart Data Distribution: Partitioning, Hashing & Indexing at Scale
   description: |
-    Event Title: System Design Deep Dive - Smart Data Distribution: Partitioning, Hashing  Indexing at Scale   Event Description:  Join us for a deep dive into the core building blocks of scalable systems: data partitioning, consistent hashing, and indexing.
+    System Design Deep Dive - Smart Data Distribution: Partitioning, Hashing & Indexing at Scale Join us for a deep dive into the core building blocks of scalable systems: data partitioning, consistent hashing, and indexing. Whether you're designing distributed databases, caching systems, or high-performance services, understanding how data is stored, routed, and retrieved efficiently is essential.
   category_style: tech-talk
   uid: "smart_data_distribution:_partitioning_hashing__indexing_at_scale_20250629"
   category_name: Tech Talk
@@ -1787,7 +1784,7 @@
 - title: |
     LeetCode Summer Bootcamp: Medium Level Week 1
   description: |
-    Join our term for a Mid Level Program!  You can earn certificate by signing up right now and solve tasks with us in the next 4 weeks!  Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Join our term for a Mid Level Program! You can earn certificate by signing up right now and solve tasks with us in the next 4 weeks! Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp:_medium_level_week_1_20250705"
   category_name: Tech Talk
@@ -1827,7 +1824,7 @@
 - title: |
     LeetCode Summer Bootcamp: Medium Level Week 2
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp:_medium_level_week_2_20250712"
   category_name: Tech Talk
@@ -1846,7 +1843,7 @@
 
 - title: |
     Scaling Smart: Deep Dive into Consistent Hashing (Continued) & Advanced Indexing
-  description: "Event Title: Scaling Smart: Deep Dive into Consistent Hashing (Continued)  Advanced Indexing   Event Description: In this technical session, we\u2019ll continue our deep dive into Consistent Hashing, exploring advanced strategies and practical design patterns used in distributed systems to achieve scalability and resilience.\n"
+  description: "In this technical session, we\u2019ll continue our deep dive into Consistent Hashing, exploring advanced strategies and practical design patterns used in distributed systems to achieve scalability and resilience. We'll also explore the wide landscape of Indexing strategies that power efficient data access \u2014 from foundational approaches to specialized techniques used in high-performance systems.\n"
   category_style: tech-talk
   uid: "scaling_smart:_deep_dive_into_consistent_hashing_(continued)__advanced_indexing_20250713"
   category_name: Tech Talk
@@ -1865,8 +1862,7 @@
 
 - title: |
     Data Careers Evening with Michelin: Mock Interviews & HR Tips
-  description: |
-    The Women Coding Community is excited to partner with the Michelin Data Team for a special evening of career insights, networking, and professional development in the data field.
+  description: "The Women Coding Community is excited to partner with the Michelin Data Team for a special evening of career insights, networking, and professional development in the data field. This unique event will feature two standout sessions: A career-focused talk by Michelin\u2019s HR Director, offering practical advice on navigating today\u2019s job market, especially for women in data and tech.\n"
   category_style: tech-talk
   uid: "data_careers_evening_with_michelin:_mock_interviews__hr_tips_20250716"
   category_name: Tech Talk
@@ -1882,7 +1878,7 @@
 - title: |
     LeetCode Summer Bootcamp: Medium Level Week 3
   description: |
-    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?  Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
   uid: "leetcode_summer_bootcamp:_medium_level_week_3_20250719"
   category_name: Tech Talk
@@ -2039,8 +2035,7 @@
 
 - title: |
     System Design : Building a Distributed Message Queue
-  description: |
-    Event Title: System Design : Building a Distributed Message Queue   Date  Time: 10th August at 6:00 PM (BST)  Event Description: Message queues are the backbone of modern distributed systems  enabling decoupling, scalability, and fault tolerance across microservices and large-scale platforms.
+  description: "Message queues are the backbone of modern distributed systems \u2014 enabling decoupling, scalability, and fault tolerance across microservices and large-scale platforms. In this session, we\u2019ll explore how to design a Distributed Message Queue from the ground up. Whether you\u2019re prepping for system design interviews or building production-grade infrastructure, this talk will give you a solid foundation.\n"
   category_style: tech-talk
   uid: "system_design_:_building_a_distributed_message_queue_20250810"
   category_name: Tech Talk
@@ -2100,7 +2095,7 @@
 - title: |
     System Design : Distributed Message Queue (Part 2)
   description: |
-    Event Title: System Design : Distributed Message Queue (Part 2)   Date  Time: 24th August at 6:00 PM (BST)  Event Description: In our last session, we began designing a Distributed Message Queue but ran out of time before covering some critical aspects.
+    In our last session, we began designing a Distributed Message Queue but ran out of time before covering some critical aspects.
   category_style: tech-talk
   uid: "system_design_:_distributed_message_queue_(part_2)_20250824"
   category_name: Tech Talk
@@ -2118,7 +2113,7 @@
     target: _blank
 
 - title: "\U0001F680 Level Up Your CV: Refresh. Revamp. Rise.\n"
-  description: "Transform your resume, get expert feedback, and boost your confidence  all in one power-packed online session!   Your CV is your ticket to new opportunities  but is it truly showing the best of you? Whether you\u2019re chasing your first tech role, aiming for a promotion, or ready for a career leap, this online CV Clinic will help you turn your resume into a job-winning story.\n"
+  description: "Transform your resume, get expert feedback, and boost your confidence \u2014 all in one power-packed online session! Your CV is your ticket to new opportunities \u2014 but is it truly showing the best of you? Whether you\u2019re chasing your first tech role, aiming for a promotion, or ready for a career leap, this online CV Clinic will help you turn your resume into a job-winning story.\n"
   category_style: tech-talk
   uid: "\U0001F680_level_up_your_cv:_refresh._revamp._rise._20250827"
   category_name: Tech Talk
@@ -2153,7 +2148,7 @@
 
 - title: |
     Designing an S3-Like Object Storage System
-  description: "Event Title: Designing an S3-Like Object Storage System   Date  Time: 7th September at 6:00 PM (BST)  Event Description: Curious how Amazon S3 and similar systems store billions of objects reliably and efficiently? Join us for a deep dive into the world of object-oriented storage, where we\u2019ll break down the architecture, trade-offs, and design patterns behind scalable storage systems.\n"
+  description: "Curious how Amazon S3 and similar systems store billions of objects reliably and efficiently? Join us for a deep dive into the world of object-oriented storage, where we\u2019ll break down the architecture, trade-offs, and design patterns behind scalable storage systems.\n"
   category_style: tech-talk
   uid: "designing_an_s3-like_object_storage_system_20250907"
   category_name: Tech Talk
@@ -2963,7 +2958,7 @@
 
 - title: Design Patterns Course
   description: |
-    Join Women Coding Community for our next session on design patterns!  Design Patterns Course In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book.
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
   category_style: tech-talk
   uid: "design_patterns_course_20260331"
   category_name: Tech Talk
