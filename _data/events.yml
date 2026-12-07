@@ -12,12 +12,23 @@
   image:
     path: "/assets/images/events/event-book-club-053024.jpeg"
     alt: The Pragmatic Programmer book cover
-  link:
-    path: https://www.meetup.com/women-coding-community/events/300856519
-    title: View meetup event
-    target: _blank
   uid: "book_club:_the_pragmatic_programmer_20240530"
   speaker: ""
+
+- title: Speaking Club
+  description: |
+    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!
+  category_style: tech-talk
+  uid: "speaking_club_20240605"
+  category_name: Tech Talk
+  date: WED, JUN 5, 2024
+  expiration: "20240605"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_521321615.jpeg"
+    alt: WCC event image
 
 - title: |
     Getting Started with IaC - An Intro to Terraform
@@ -33,12 +44,11 @@
     path: "/assets/images/events/event-tech-talk-060624.jpeg"
     alt: Speaker of event
   link:
-    path: https://www.meetup.com/women-coding-community/events/300906339
-    title: View meetup event
+    path: https://youtu.be/Kc5hIYvqiUg
+    title: Watch recording
     target: _blank
   resources:
     presentation: /assets/resources/events/tech-talk-060624.pdf
-    youtube: https://youtu.be/Kc5hIYvqiUg
   uid: "getting_started_with_iac_-_an_intro_to_terraform_20240606"
   host: ""
 
@@ -55,12 +65,39 @@
   image:
     path: "/assets/images/events/event-writing-club.jpeg"
     alt: Square poster of event
-  link:
-    path: https://www.meetup.com/women-coding-community/events/301218272/
-    title: View meetup event
-    target: _blank
   uid: "writing_club_with_women_coding_community_20240613"
   speaker: ""
+
+- title: "\U0001F31F Launch Event: Unlocking IT Careers with Women Coding Community! \U0001F31F\n"
+  description: |
+    The Women Coding Community is thrilled to invite you to a special day dedicated to honoring the achievements and contributions of women in engineering! This event promises to be an inspiring and empowering experience for all. Lightning Talks: Dive into captivating presentations delivered by accomplished women leaders in engineering. Gain insights into their journeys, successes, and innovative projects.
+  category_style: tech-talk
+  uid: "\U0001F31F_launch_event:_unlocking_it_careers_with_women_coding_community!_\U0001F31F_20240619"
+  category_name: Tech Talk
+  date: WED, JUN 19, 2024
+  expiration: "20240619"
+  host: ""
+  speaker: ""
+  time: 6:30 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_521516935.jpeg"
+    alt: WCC event image
+
+- title: |
+    Book Club: The Pragmatic Programmer (continued!)
+  description: |
+    In last month's bookclub, we had a lively discussion of the first few chapters of the Pragmatic Programmer, including the DRY (Don't Repeat Yourself) principle. Join us for a discussion of the second part of this essential guide to writing clear and maintainable code.
+  category_style: book-club
+  uid: "book_club:_the_pragmatic_programmer_(continued!)_20240627"
+  category_name: Book Club
+  date: THU, JUN 27, 2024
+  expiration: "20240627"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_521764012.jpeg"
+    alt: WCC event image
 
 - title: |
     Polars: A Powerful Alternative To Pandas
@@ -76,10 +113,6 @@
   image:
     path: "/assets/images/events/event-tech-talk-030724.jpg"
     alt: Square poster of event
-  link:
-    path: https://www.meetup.com/women-coding-community/events/301378711/
-    title: View meetup event
-    target: _blank
   uid: "polars:_a_powerful_alternative_to_pandas_20240703"
   host: ""
 
@@ -97,8 +130,8 @@
     path: "/assets/images/events/event-coding-club.jpg"
     alt: Square poster of event
   link:
-    path: https://www.meetup.com/women-coding-community/events/301872113/
-    title: View meetup event
+    path: https://youtu.be/mWoumV2G7H0
+    title: Watch recording
     target: _blank
   uid: "coding_club_with_women_coding_community_20240704"
   speaker: ""
@@ -116,10 +149,6 @@
   image:
     path: "/assets/images/events/event-writing-club.jpeg"
     alt: Square poster of event
-  link:
-    path: https://www.meetup.com/women-coding-community/events/301603784/
-    title: View meetup event
-    target: _blank
   uid: "writing_club_with_women_coding_community_20240711"
   speaker: ""
 
@@ -138,14 +167,28 @@
     path: "/assets/images/events/event-tech-talk-170724.jpeg"
     alt: Speaker of event
   link:
-    path: https://www.meetup.com/women-coding-community/events/301584337/
-    title: View meetup event
+    path: https://youtu.be/jD-53z8rn0A
+    title: Watch recording
     target: _blank
   resources:
     presentation: /assets/resources/events/tech-talk-170724.pdf
-    youtube: https://youtu.be/jD-53z8rn0A
   uid: "getting_started_with_faas:_an_introduction_to_aws_lambda_20240717"
   host: ""
+
+- title: Speaking Club
+  description: |
+    Join Women Coding Community for a life-time opportunity of watching our leaders of community practicing their talks!
+  category_style: tech-talk
+  uid: "speaking_club_20240718"
+  category_name: Tech Talk
+  date: THU, JUL 18, 2024
+  expiration: "20240718"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_521814886.jpeg"
+    alt: WCC event image
 
 - title: |
     Building Confidence in the Workplace
@@ -161,13 +204,26 @@
     path: "/assets/images/events/event-career-talk-130724.jpeg"
     alt: Speaker of event
   link:
-    path: https://www.meetup.com/women-coding-community/events/301301532/
-    title: View meetup event
+    path: https://youtu.be/lbO_icgJGME
+    title: Watch recording
     target: _blank
-  resources:
-    youtube: https://youtu.be/lbO_icgJGME
   uid: "building_confidence_in_the_workplace_20240723"
   host: ""
+
+- title: |
+    Book Club: Head First Design Patterns
+  description: "\"What\u2019s so special about design patterns? At any given moment, someone struggles with the same software design problems you have. And, chances are, someone else has already solved your problem. This edition of Head First Design Patterns\u2014now updated for Java 8\u2014shows you the tried-and-true, road-tested patterns used by developers to create functional, elegant, reusable, and flexible software.\n"
+  category_style: book-club
+  uid: "book_club:_head_first_design_patterns_20240725"
+  category_name: Book Club
+  date: THU, JUL 25, 2024
+  expiration: "20240725"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_522248014.jpeg"
+    alt: WCC event image
 
 - title: |
     Leveraging FaaS: Hands-on Workshop with AWS Lambda Using NodeJS
@@ -184,11 +240,30 @@
     path: "/assets/images/events/event-tech-talk-170731.jpeg"
     alt: square poster of event
   link:
-    path: https://www.meetup.com/women-coding-community/events/302062622/
-    title: View meetup event
+    path: https://youtu.be/5f3SOBFwytk
+    title: Watch recording
     target: _blank
   uid: "leveraging_faas:_hands-on_workshop_with_aws_lambda_using_nodejs_20240731"
   host: ""
+
+- title: Coding Club with Women Coding Community
+  description: |
+    We are excited to announce our first Coding Club session as a part of Women Coding Community! In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
+  category_style: coding-club
+  uid: "coding_club_with_women_coding_community_20240801"
+  category_name: Coding Club
+  date: THU, AUG 1, 2024
+  expiration: "20240801"
+  host: "Nonna Shakhova, Cloud Data Engineer at Kindred Group & Women Techmakers Ambassador at GDG"
+  speaker: ""
+  time: 7:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_522648706.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/4TQxk_CKV10
+    title: Watch recording
+    target: _blank
 
 - title: |
     Kedro: An open-source project for building maintainable data science pipelines
@@ -203,10 +278,6 @@
   image:
     path: "/assets/images/events/event-tech-talk-20240813.png"
     alt: Merel Theisen profile photo
-  link:
-    path: https://www.meetup.com/women-coding-community/events/301960944/
-    title: View meetup event
-    target: _blank
   uid: "kedro:_an_open-source_project_for_building_maintainable_data_science_pipelines_20240813"
   host: ""
 
@@ -216,7 +287,7 @@
     In this final talk of the series on Serverless Computing, we will focus on Edge Computing, understanding AWS Lambda@Edge and Amazon CloudFront Functions. You will learn how to choose between these tools, best practices for their use, and optimal scenarios for leveraging Edge Computing.
   category_style: tech-talk
   category_name: Tech Talk
-  date: TUE, AUG 21, 2024
+  date: WED, AUG 21, 2024
   expiration: "20240821"
   speaker: "Liliia Rafikova, Software Engineer"
   time: 7:00 PM to 8:00 PM BST
@@ -224,11 +295,27 @@
     path: "/assets/images/events/event-tech-talk-20240821.png"
     alt: Liliia profile image
   link:
-    path: https://www.meetup.com/women-coding-community/events/302490400/
-    title: View meetup event
+    path: https://youtu.be/eRbgZQXs40Y
+    title: Watch recording
     target: _blank
   uid: "living_on_the_edge:_understanding_edge_computing_on_aws_20240821"
   host: ""
+
+- title: |
+    Book Club: Head First Design Patterns - continued!
+  description: |
+    In last month's bookclub, we discussed the SOLID principles of object-oriented design, as well as the Strategy and the Observer Pattern. Join us for a discussion of the remaining patterns and principles outlined in Head First Design Patterns!
+  category_style: book-club
+  uid: "book_club:_head_first_design_patterns_-_continued!_20240829"
+  category_name: Book Club
+  date: THU, AUG 29, 2024
+  expiration: "20240829"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_522939808.jpeg"
+    alt: WCC event image
 
 - title: Volunteer with Women Coding Community
   description: |
@@ -242,10 +329,6 @@
   image:
     path: "/assets/images/events/event-volunteer-20240904.png"
     alt: square poster of event
-  link:
-    path: https://www.meetup.com/women-coding-community/events/302515055/
-    title: View meetup event
-    target: _blank
   uid: "volunteer_with_women_coding_community_20240904"
   host: ""
 
@@ -264,9 +347,9 @@
     path: "/assets/images/events/event-coding-club-3.jpg"
     alt: Coding Club with Women Coding Community  cover photo
   link:
-    path: https://meetup.com/women-coding-community/events/302579035/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/qXeMokLWhtY
+    title: Watch recording
+    target: _blank
   uid: "coding_club_with_women_coding_community_20240905"
 
 - title: |
@@ -284,9 +367,9 @@
     path: "/assets/images/events/event_522905242.webp"
     alt: Building REST services with SpringBoot cover photo
   link:
-    path: https://meetup.com/women-coding-community/events/302792154/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/b5RVy6uhLIo
+    title: Watch recording
+    target: _blank
   uid: "building_rest_services_with_springboot_20240910"
 
 - title: |
@@ -302,10 +385,6 @@
   image:
     path: "/assets/images/events/event-writing-club.jpeg"
     alt: cover photo
-  link:
-    path: https://meetup.com/women-coding-community/events/302907169
-    title: View meetup event
-    target: _target
   uid: "writing_club_with_women_coding_community_-_learn_about_infographics!_20240912"
   speaker: ""
 
@@ -323,11 +402,62 @@
   image:
     path: "/assets/images/events/event_522971307.webp"
     alt: "TDD/Unit Testing using Node.js and Jest cover photo"
-  link:
-    path: https://meetup.com/women-coding-community/events/302890136/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
   uid: "tdd/unit_testing_using_node.js_and_jest_20240918"
+
+- title: Testing NextJS applications
+  description: |
+    Join Women Coding Community for the upcoming Tech Talk! This event will provide an overview of testing strategies for NextJS/React application and giving useful insights and hands-on examples to get a better understanding of the topic.
+  category_style: tech-talk
+  uid: "testing_nextjs_applications_20240923"
+  category_name: Tech Talk
+  date: MON, SEP 23, 2024
+  expiration: "20240923"
+  host: "Adriana Zencke Zimmermann and Julia Babahina, Lead Risk Management Specialist at Swift"
+  speaker: "Stephanie Senoner, Engineering Manager at Zopa"
+  time: 8:00 PM to 10:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_523285218.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/gO3eytcsmLs
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Career Club with Women Coding Community - Building a Career Development Plan
+  description: |
+    We are thrilled to announce that Women Coding Community is starting a Career Club - a community channel, where we are going to come together to discuss career-related topics including career development and progression.
+  category_style: career-club
+  uid: "career_club_with_women_coding_community_-_building_a_career_development_plan_20240924"
+  category_name: Career Club
+  date: TUE, SEP 24, 2024
+  expiration: "20240924"
+  host: "Irina Kamalova"
+  speaker: "Julia Babahina, Co-Founder / Director of Women Coding Community and a Lead Risk Management Specialist at Swift"
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_523436145.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/h1oXdryuPsE
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Book Club: Mindset
+  description: |
+    "After decades of research, world-renowned Stanford University psychologist Carol S. Dweck, Ph.D., discovered a simple but groundbreaking idea: the power of mindset. In this brilliant book, she shows how success in school, work, sports, the arts, and almost every area of human endeavor can be dramatically influenced by how we think about our talents and abilities.
+  category_style: book-club
+  uid: "book_club:_mindset_20240926"
+  category_name: Book Club
+  date: THU, SEP 26, 2024
+  expiration: "20240926"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_523319415.jpeg"
+    alt: WCC event image
 
 - title: |
     The Power of NLP: Transforming Text into Actionable Intelligence
@@ -341,12 +471,12 @@
   speaker: "Busra Ecem Sakar"
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/2/d/b/event_522793019.webp"
+    path: "/assets/images/events/event_522793019.webp"
     alt: "The Power of NLP: Transforming Text into Actionable Intelligence cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/302714738/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/cytX9bNU-Oc
+    title: Watch recording
+    target: _blank
   uid: "the_power_of_nlp:_transforming_text_into_actionable_intelligence_20241002"
 
 - title: Coding Club with Women Coding Community
@@ -360,12 +490,12 @@
   speaker: ""
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/4/7/c/1/event_523338369.webp"
+    path: "/assets/images/events/past/event_523338369.webp"
     alt: Coding Club with Women Coding Community  cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/303263034/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/NEwGXMVKwJE
+    title: Watch recording
+    target: _blank
   uid: "coding_club_with_women_coding_community_20241003"
 
 - title: |
@@ -379,33 +509,13 @@
   speaker: "Kirsty Harland"
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/e/e/9/event_523216105.webp"
+    path: "/assets/images/events/past/event_523216105.webp"
     alt: "The Power of Negotiation: Women Claiming Their Worth in Tech cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/303139655/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/oucZu4y_30o
+    title: Watch recording
+    target: _blank
   uid: "the_power_of_negotiation:_women_claiming_their_worth_in_tech_20241008"
-
-- title: |
-    Writing Club - applying the Pyramid Principle in your writing
-  description: |
-    We are excited to continue with our Writing Club sessions as a part of Women Coding Community!
-  category_style: writing-club
-  category_name: Writing Club
-  date: THU, OCT 10, 2024
-  expiration: "20241010"
-  host: "Irina Kamalova"
-  speaker: "Julia Babahina"
-  time: 6:00 PM UTC
-  image:
-    path: "https://secure.meetupstatic.com/photos/event/e/3/0/9/event_523738121.webp"
-    alt: "Writing Club - applying the Pyramid Principle in your writing  cover photo"
-  link:
-    path: https://www.meetup.com/women-coding-community/events/303682675/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
-  uid: "writing_club_-_applying_the_pyramid_principle_in_your_writing_20241010"
 
 - title: Design Patterns Course
   description: |
@@ -418,13 +528,52 @@
   speaker: ""
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/1/4/9/event_523593097.webp"
+    path: "/assets/images/events/past/event_523593097.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/303526166/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Cv5JGIwAtNo
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241016"
+
+- title: |
+    Career Club with Women Coding Community - Tailoring Career Quarterly
+  description: |
+    We are thrilled to continue a Career Club with Women Coding Community - a community channel, where we come together to discuss career-related topics including career development and progression.
+  category_style: career-club
+  uid: "career_club_with_women_coding_community_-_tailoring_career_quarterly_20241017"
+  category_name: Career Club
+  date: THU, OCT 17, 2024
+  expiration: "20241017"
+  host: "Julia Babahina"
+  speaker: "Irina Kamalova"
+  time: 7:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_523807426.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/z8XoGZkmnfk
+    title: Watch recording
+    target: _blank
+
+- title: Design Patterns Course
+  description: |
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
+  category_style: tech-talk
+  uid: "design_patterns_course_20241023"
+  category_name: Tech Talk
+  date: WED, OCT 23, 2024
+  expiration: "20241023"
+  host: "Irina Kamalova and Sonali Goel, Leslie Reyes Puente"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_524114859.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/WgInJgRMu70
+    title: Watch recording
+    target: _blank
 
 - title: |
     Book Club: Mindset
@@ -437,12 +586,8 @@
   speaker: ""
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/8/1/7/event_523319415.webp"
+    path: "/assets/images/events/past/event_523319415.webp"
     alt: "Book Club: Mindset cover photo"
-  link:
-    path: https://www.meetup.com/women-coding-community/events/303700311/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
   uid: "book_club:_mindset_20241024"
 
 - title: |
@@ -457,12 +602,12 @@
   speaker: "Caroline Morton"
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/3/f/5/600_523829685.webp?w=750"
+    path: "/assets/images/events/past/600_523829685.webp"
     alt: "Introduction to SurrealDB: A Modern Database for the Future"
   link:
-    path: https://www.meetup.com/women-coding-community/events/303450437
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/yoFJpc4hDYk
+    title: Watch recording
+    target: _blank
   uid: "introduction_to_surrealdb:_a_modern_database_for_the_future_20241028"
 
 - title: |
@@ -477,13 +622,32 @@
   speaker: "Oyinkansola Aremu"
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/9/a/a/event_523775242.webp"
+    path: "/assets/images/events/past/event_523775242.webp"
     alt: "Cloud Career Journeys: DevOps Engineering cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/303257659/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/k9wrHeXp8IU
+    title: Watch recording
+    target: _blank
   uid: "cloud_career_journeys:_devops_engineering_20241029"
+
+- title: Design Patterns Course
+  description: |
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
+  category_style: tech-talk
+  uid: "design_patterns_course_20241030"
+  category_name: Tech Talk
+  date: WED, OCT 30, 2024
+  expiration: "20241030"
+  host: "Irina Kamalova and Sonali Goel, Leslie Reyes Puente"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524115669.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/P5-1O6ps6O0
+    title: Watch recording
+    target: _blank
 
 - title: |
     Hands-On with SurrealDB: Exploring Key Features in Practice
@@ -496,12 +660,12 @@
   speaker: "Caroline Morton and Alexander Fridriksson"
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/d/9/d/600_523883965.webp?w=750"
+    path: "/assets/images/events/past/600_523883965.webp"
     alt: Speakers Image
   link:
-    path: https://www.meetup.com/women-coding-community/events/303704265
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/G_WRmyuvGw4
+    title: Watch recording
+    target: _blank
   uid: "hands-on_with_surrealdb:_exploring_key_features_in_practice_20241104"
 
 - title: |
@@ -510,19 +674,38 @@
     In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
   category_style: tech-talk
   category_name: Tech Talk
-  date: MON, NOV 06, 2024
+  date: WED, NOV 6, 2024
   expiration: "20241106"
   host: "Irina Kamalova"
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/d/2/b/600_524252043.webp?w=750"
+    path: "/assets/images/events/past/600_524252043.webp"
     alt: Speakers Image
   link:
-    path: https://www.meetup.com/women-coding-community/events/304160911
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Fczao5JoK4k
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241106"
+
+- title: Coding Club with Women Coding Community
+  description: |
+    We are excited to announce our next Coding Club session as a part of Women Coding Community! In subsequent sessions, we will delve into solving basic algorithmic problems, using "Grokking Algorithms" as our reference book, and thoroughly cover the fundamentals of the language.
+  category_style: coding-club
+  uid: "coding_club_with_women_coding_community_20241107"
+  category_name: Coding Club
+  date: THU, NOV 7, 2024
+  expiration: "20241107"
+  host: "Nonna Shakhova, Cloud Data Engineer at Kindred Group & Women Techmakers Ambassador at GDG and Irina Kamalova"
+  speaker: ""
+  time: 7:00 PM to 9:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_523338369.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/m5wPHi5U9Ms
+    title: Watch recording
+    target: _blank
 
 - title: |
     SurrealDB and the WCC Platform: Practical Application in Real-World Projects
@@ -535,13 +718,90 @@
   speaker: "Caroline Morton and Alexander Fridriksson"
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/d/b/7/600_523883991.webp?w=750"
+    path: "/assets/images/events/past/600_523883991.webp"
     alt: Speakers Image
   link:
-    path: https://www.meetup.com/women-coding-community/events/303704402
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/VMrnNiiM5No
+    title: Watch recording
+    target: _blank
   uid: "surrealdb_and_the_wcc_platform:_practical_application_in_real-world_projects_20241111"
+
+- title: Design Patterns Course
+  description: |
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
+  category_style: tech-talk
+  uid: "design_patterns_course_20241113"
+  category_name: Tech Talk
+  date: WED, NOV 13, 2024
+  expiration: "20241113"
+  host: "Irina Kamalova and Sonali Goel, Leslie Reyes Puente"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524635249.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/eeMNWrHeZ1Q
+    title: Watch recording
+    target: _blank
+
+- title: Breaking Barriers and Finding Opportunities
+  description: "Join the Women Coding Community for an insightful and empowering panel discussion on the Breaking Barriers and Finding Opportunities, where our panelists share insights on overcoming challenges and seizing opportunities in the tech industry. Whether you\u2019re considering a career in tech or seeking direction, this discussion will motivate and inspire your journey forward.\n"
+  category_style: tech-talk
+  uid: "breaking_barriers_and_finding_opportunities_20241114"
+  category_name: Tech Talk
+  date: THU, NOV 14, 2024
+  expiration: "20241114"
+  host: "Madhura Chaganty"
+  speaker: ""
+  time: 7:00 PM to 8:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524306159.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/pz8wAW4sjvY
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Workshop: Machine Learning with Kedro
+  description: |
+    Kedro is an open-source Python framework designed to help data scientists and engineers create reproducible, maintainable, and modular data pipelines. By incorporating software engineering best practices, Kedro enables the development of production-ready code from the start.
+  category_style: tech-talk
+  uid: "workshop:_machine_learning_with_kedro_20241118"
+  category_name: Tech Talk
+  date: MON, NOV 18, 2024
+  expiration: "20241118"
+  host: "Silke Nodwell"
+  speaker: "Merel Theisen"
+  time: 7:00 PM to 8:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524121241.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/iE8BsUNf05A
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Cloud Career Journeys: Platform Engineering
+  description: |
+    Join Women Coding Community for another session in our exciting series on exploring cloud careers featuring expert speakers who are excelling in various cloud-based roles. This session is on Platform Engineering and you will gain a general overview and valuable insights into the role, including practical tips, expert advice, and key resources for those looking to transition.
+  category_style: tech-talk
+  uid: "cloud_career_journeys:_platform_engineering_20241119"
+  category_name: Tech Talk
+  date: TUE, NOV 19, 2024
+  expiration: "20241119"
+  host: "Airat Yusuff"
+  speaker: "Ngone NDIAYE"
+  time: 7:00 PM to 8:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_523775266.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/zygaCZzttmM
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -554,12 +814,12 @@
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/8/9/6/event_524635446.webp"
+    path: "/assets/images/events/past/event_524635446.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/304160932/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/J_VO0r1OI7k
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241120"
 
 - title: |
@@ -573,12 +833,8 @@
   speaker: "Nonna Shakhova"
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/3/8/8/event_524685960.webp"
+    path: "/assets/images/events/past/event_524685960.webp"
     alt: "Christmas Coding Challenge Kickoff: Unwrap Your Skills! cover photo"
-  link:
-    path: https://www.meetup.com/women-coding-community/events/304549212/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
   uid: "christmas_coding_challenge_kickoff:_unwrap_your_skills!_20241125"
 
 - title: Design Patterns Course
@@ -592,13 +848,29 @@
   speaker: "Irina Kamalova"
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/8/b/0/event_524635472.webp"
+    path: "/assets/images/events/past/event_524635472.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/304160940/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/OHdgY5OwviU
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241127"
+
+- title: |
+    Coding Club Python : Mastering NumPy - Session 1
+  description: |
+    Mastering NumPy - A 2-Session Course Dive into the world of data manipulation and scientific computing with our 2-session course on NumPy, the cornerstone of Python data analysis. We'll take you step-by-step through the basics and advanced features of NumPy, enabling you to efficiently handle large datasets.
+  category_style: coding-club
+  uid: "coding_club_python_:_mastering_numpy_-_session_1_20241128"
+  category_name: Coding Club
+  date: THU, NOV 28, 2024
+  expiration: "20241128"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524812063.jpeg"
+    alt: WCC event image
 
 - title: |
     Responsible AI: the impact of AI on the environment
@@ -611,12 +883,12 @@
   speaker: "Alicia Remont Ospina"
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/4/6/6/0/event_524238016.webp"
+    path: "/assets/images/events/past/event_524238016.webp"
     alt: "Responsible AI: the impact of AI on the environment  cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/303919087/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/QXNg7wBPKk8
+    title: Watch recording
+    target: _blank
   uid: "responsible_ai:_the_impact_of_ai_on_the_environment_20241202"
 
 - title: Design Patterns Course
@@ -630,13 +902,29 @@
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/9/4/6/event_524635622.webp"
+    path: "/assets/images/events/past/event_524635622.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/304160953/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Txt2cEx5BaI
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241204"
+
+- title: |
+    Coding Club Python : Mastering NumPy - Session 2
+  description: |
+    In the second session of the Mastering NumPy - A 2-Session Course we delve deeper into the advanced features of NumPy. This session is designed to enhance your skills and enable you to perform complex data manipulations with ease. What You'll Learn in Session 2: Compare and Search - Learn to perform logical operations on arrays and efficiently locate specific values, making data retrieval easy.
+  category_style: coding-club
+  uid: "coding_club_python_:_mastering_numpy_-_session_2_20241205"
+  category_name: Coding Club
+  date: THU, DEC 5, 2024
+  expiration: "20241205"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524812900.jpeg"
+    alt: WCC event image
 
 - title: Design Patterns Course
   description: |
@@ -649,12 +937,12 @@
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/9/8/9/event_524635689.webp"
+    path: "/assets/images/events/past/event_524635689.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/304160990/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/yA5qCobbRdU
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241211"
 
 - title: |
@@ -667,15 +955,34 @@
   expiration: "20241212"
   host: "Irina Kamalova"
   speaker: "Julia Babahina"
-  time: 7:00 PM UTC
+  time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/3/0/9/event_523738121.webp"
+    path: "/assets/images/events/past/event_523738121.webp"
     alt: "Writing Club - applying the Pyramid Principle in your writing  cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/303682675/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
-  uid: "writing_club_-_applying_the_pyramid_principle_in_your_writing_20241212"
+    path: https://youtu.be/Wx_H933rQqA
+    title: Watch recording
+    target: _blank
+  uid: "writing_club_-_applying_the_pyramid_principle_in_your_writing_20241010"
+
+- title: The Role of Statistics in Machine Learning
+  description: |
+    From identifying fraud to forecasting consumer behaviour, machine learning has changed the way we tackle challenging issues. However, at the core of every successful machine learning model lies a set of essential statistical concepts. This session will explore the importance of having a solid understanding of statistics before diving into machine learning.
+  category_style: tech-talk
+  uid: "the_role_of_statistics_in_machine_learning_20241216"
+  category_name: Tech Talk
+  date: MON, DEC 16, 2024
+  expiration: "20241216"
+  host: "Silke Nodwell"
+  speaker: "Busra Ecem Sakar"
+  time: 7:00 PM to 8:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_524985074.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/6x7gKqUiG7Y
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -688,13 +995,86 @@
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/a/0/7/event_524635815.webp"
+    path: "/assets/images/events/past/event_524635815.webp"
     alt: Design Patterns Course cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/304161000/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/wCf5t9PI_B8
+    title: Watch recording
+    target: _blank
   uid: "design_patterns_course_20241218"
+
+- title: Design Patterns Course Completion
+  description: |
+    Join us for the grand finale of our Design Patterns Course! Let's celebrate the completion of this incredible learning journey together. Welcome and Opening Remarks: Reflect on our journey and kick off the celebration. Course Highlights & Recap: Relive the key moments and achievements of the course. Recognitions & Awards: Celebrate the standout contributions and milestones of our participants.
+  category_style: tech-talk
+  uid: "design_patterns_course_completion_20250115"
+  category_name: Tech Talk
+  date: WED, JAN 15, 2025
+  expiration: "20250115"
+  host: "Rajani Rao"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_525296497.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/vK2cSBIUmIo
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Celebrating Success : 2024 Achievements
+  description: "Join us for a grand celebration of the incredible achievements of 2024! We\u2019ll award mentors and mentees with certificates for their hard work, reflect on the success of our Mentorship Programme, applaud volunteers for their contributions to the various events, and celebrate the creativity from our Xmas Coding Challenge.\n"
+  category_style: tech-talk
+  uid: "celebrating_success_:_2024_achievements_20250128"
+  category_name: Tech Talk
+  date: TUE, JAN 28, 2025
+  expiration: "20250128"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 9:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_525799520.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/4cbyoWaPlKs
+    title: Watch recording
+    target: _blank
+
+- title: "From Algorithms to Action: The Technology Driving Amazon\u2019s Supply Chain\n"
+  description: |
+    Ever wonder how Amazon manages its supply chain? Join us to uncover the technology and innovation behind the scenes in our tech talk, "From Algorithms to Action: The Technology Driving Supply Chain" presented by three expert speakers from Amazon's Supply Chain team. Following this, gain invaluable insights from two career-focused talks designed to empower your professional journey.
+  category_style: tech-talk
+  uid: "from_algorithms_to_action:_the_technology_driving_amazon\u2019s_supply_chain_20250129"
+  category_name: Tech Talk
+  date: WED, JAN 29, 2025
+  expiration: "20250129"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 8:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_525406809.jpeg"
+    alt: WCC event image
+
+- title: |
+    Coding Club Python : Data with Pandas - Session 1
+  description: |
+    Unlock the power of data analysis with Pandas, one of Python's most versatile libraries! This study group is designed for beginners and intermediate Python users who want to deepen their data skills. Together, we'll tackle the "Gateway to Pandas" course from JetBrains Academy in 4 interactive and practical sessions. Join us to learn, collaborate, and apply your knowledge to real-world data challenges.
+  category_style: coding-club
+  uid: "coding_club_python_:_data_with_pandas_-_session_1_20250130"
+  category_name: Coding Club
+  date: THU, JAN 30, 2025
+  expiration: "20250130"
+  host: ""
+  speaker: ""
+  time: 8:00 PM to 9:00 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_525811382.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/TDOK4cWogYQ
+    title: Watch recording
+    target: _blank
 
 - title: |
     Writing Club: Empowering Women through Writing
@@ -708,12 +1088,12 @@
   speaker: "Julia Babahina"
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/a/7/a/event_525734970.webp"
+    path: "/assets/images/events/past/event_525734970.webp"
     alt: "Writing Club: Empowering Women through Writing  cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/305628660/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/IfReTD_CRko
+    title: Watch recording
+    target: _blank
   uid: "writing_club:_empowering_women_through_writing_20250206"
 
 - title: |
@@ -728,12 +1108,12 @@
   speaker: ""
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/a/c/2/event_526003714.webp"
+    path: "/assets/images/events/past/event_526003714.webp"
     alt: "Coding Club Python : Data with Pandas - Session 2 cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/305916894/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/IUZ4T_Ev5Xg
+    title: Watch recording
+    target: _blank
   uid: "coding_club_python_:_data_with_pandas_-_session_2_20250213"
 
 - title: |
@@ -747,33 +1127,13 @@
   speaker: ""
   time: 7:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/1/7/0/6/event_525965894.webp"
+    path: "/assets/images/events/past/event_525965894.webp"
     alt: "Breaking barriers: How to enter and excel in consulting career  cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/305868788/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Z6zDOclWjpo
+    title: Watch recording
+    target: _blank
   uid: "breaking_barriers:_how_to_enter_and_excel_in_consulting_career_20250220"
-
-- title: |
-    Book Club: Designing Machine Learning Systems
-  description: |
-    About the Book "This book will help you tackle scenarios such as: * Engineering data and choosing the right metrics to solve a business problem * Automating the process for continually developing, evaluating, deploying, and updating models * Developing a monitoring system to quickly detect and address issues your models might encounter in production * Architecting an ML platform that serves across use cases * Developing responsible ML systems" https://www.goodreads.com/book/show/60715378-designing-machine-learning-systems
-  category_style: book-club
-  category_name: Book Club
-  date: THU, FEB 27, 2025
-  expiration: "20250227"
-  host: " and Prabha Venkatesh |"
-  speaker: ""
-  time: 7:00 PM UTC
-  image:
-    path: "https://secure.meetupstatic.com/photos/event/d/a/c/6/event_525776006.webp"
-    alt: "Book Club: Designing Machine Learning Systems cover photo"
-  link:
-    path: https://www.meetup.com/women-coding-community/events/305685162/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
-  uid: "book_club:_designing_machine_learning_systems_20250227"
 
 - title: |
     Coding Club Python : Data with Pandas - Session 3
@@ -787,13 +1147,51 @@
   speaker: ""
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/c/2/9/event_525811785.webp"
+    path: "/assets/images/events/past/event_525811785.webp"
     alt: "Coding Club Python : Data with Pandas - Session 3 cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/305708050/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/6Xt7SnLONGY
+    title: Watch recording
+    target: _blank
   uid: "coding_club_python_:_data_with_pandas_-_session_3_20250227"
+
+- title: Women's Day Special SQL Challenge Launch Event
+  description: "Join the Ultimate 6-Week SQL Challenge and Master Your Skills! Are you ready to level up your SQL skills and prepare for technical interviews? Join our 6-week SQL Challenge, this is the launch event where you will get to know everything about the 6-weeks challenge, how to register and how to progress. What\u2019s in it for you?\n"
+  category_style: tech-talk
+  uid: "women's_day_special_sql_challenge_launch_event_20250304"
+  category_name: Tech Talk
+  date: TUE, MAR 4, 2025
+  expiration: "20250304"
+  host: "Busra Ecem Sakar"
+  speaker: ""
+  time: 7:00 PM to 7:30 PM GMT
+  image:
+    path: "/assets/images/events/past/highres_526415227.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/xTQ6cCQr8-0
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Book Club: Designing Machine Learning Systems
+  description: |
+    About the Book "This book will help you tackle scenarios such as: * Engineering data and choosing the right metrics to solve a business problem * Automating the process for continually developing, evaluating, deploying, and updating models * Developing a monitoring system to quickly detect and address issues your models might encounter in production * Architecting an ML platform that serves across use cases * Developing responsible ML systems" https://www.goodreads.com/book/show/60715378-designing-machine-learning-systems
+  category_style: book-club
+  category_name: Book Club
+  date: THU, MAR 6, 2025
+  expiration: "20250306"
+  host: " and Prabha Venkatesh |"
+  speaker: ""
+  time: 7:00 PM UTC
+  image:
+    path: "/assets/images/events/past/event_525776006.webp"
+    alt: "Book Club: Designing Machine Learning Systems cover photo"
+  link:
+    path: https://youtu.be/m2ZUSTyOuPA
+    title: Watch recording
+    target: _blank
+  uid: "book_club:_designing_machine_learning_systems_20250227"
 
 - title: |
     Celebrating International Women's Day
@@ -801,18 +1199,14 @@
     Join Women Coding Community, Women in Rust and SurrealDB as we celebrate the progress and achievements of women in technology and innovation!
   category_style: tech-talk
   category_name: Tech Talk
-  date: THU, MAR 11, 2025
+  date: TUE, MAR 11, 2025
   expiration: "20250312"
   host: ""
   speaker: ""
   time: 6:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/4/1/1/a/600_526576666.webp"
+    path: "/assets/images/events/past/600_526576666.webp"
     alt: event cover
-  link:
-    path: https://www.meetup.com/women-coding-community/events/306483318/
-    title: View meetup event
-    target: _target
   uid: "celebrating_international_women's_day_20250312"
 
 - title: |
@@ -827,12 +1221,12 @@
   speaker: ""
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/c/6/9/event_525811849.webp"
+    path: "/assets/images/events/past/event_525811849.webp"
     alt: "Coding Club Python : Data with Pandas - Session 4 cover photo"
   link:
-    path: https://www.meetup.com/women-coding-community/events/305708664/?eventOrigin=group_events_list
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/2p9DzRjLiak
+    title: Watch recording
+    target: _blank
   uid: "coding_club_python_:_data_with_pandas_-_session_4_20250313"
 
 - title: |
@@ -846,12 +1240,12 @@
   speaker: "Annelie van Milink"
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/c/c/5/600_526488325.webp"
+    path: "/assets/images/events/past/600_526488325.webp"
     alt: event cover
   link:
-    path: https://www.meetup.com/women-coding-community/events/306434480
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/YgjwSWzcpmU
+    title: Watch recording
+    target: _blank
   uid: "career_journey_in_information_security_20250321"
 
 - title: |
@@ -859,19 +1253,58 @@
   description: "Part 2 of this bookclub: discussion of chapters 7-11 in the book. You can join even if you couldn\u2019t make it to part 1.  This book will help you tackle scenarios such as:\nEngineering data and choosing the right metrics to solve a business problem and much more.\n"
   category_style: book-club
   category_name: Book Club
-  date: THU, MAR 24, 2025
+  date: MON, MAR 24, 2025
   expiration: "20250325"
   host: "Silke Nodwell and Prabha Venkatesh"
   speaker: ""
   time: 8:00 PM UTC
   image:
-    path: "https://secure.meetupstatic.com/photos/event/c/1/d/d/600_526609629.webp"
+    path: "/assets/images/events/past/600_526609629.webp"
     alt: event cover
   link:
-    path: https://www.meetup.com/women-coding-community/events/306547756/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/TTFt8UythfY
+    title: Watch recording
+    target: _blank
   uid: "book_club:_designing_machine_learning_systems_(part_2)_20250325"
+
+- title: |
+    Designing for Everyone: How Accessibility makes you a better developer
+  description: "Accessibility isn\u2019t just about making the web usable for people with disabilities\u2014it actually makes everything better. Better code, better design, better experiences for everyone. In this talk, I\u2019ll dive into why accessibility should be a core part of the development from the start and how small, simple changes can have a huge impact.\n"
+  category_style: tech-talk
+  uid: "designing_for_everyone:_how_accessibility_makes_you_a_better_developer_20250402"
+  category_name: Tech Talk
+  date: WED, APR 2, 2025
+  expiration: "20250402"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_526742500.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/Vj2NLCjZLT0
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Writing Club: Learning about technical writing and why it matters
+  description: |
+    Dear Community, the upcoming Writing Club session is one of the most exciting ones to date! Join us to learn about technical writing! Technical writing is a crucial skill in the tech industry, bridging the gap between complex information and clear, accessible communication.
+  category_style: writing-club
+  uid: "writing_club:_learning_about_technical_writing_and_why_it_matters_20250403"
+  category_name: Writing Club
+  date: THU, APR 3, 2025
+  expiration: "20250403"
+  host: "Julia Babahina and Nonna Shakhova"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_526744962.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/S4uM3oP5qn8
+    title: Watch recording
+    target: _blank
 
 - title: |
     WCC Annual Mentorship Program Launch
@@ -884,12 +1317,12 @@
   speaker: ""
   time: 7:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/7/1/600_527163697.webp"
+    path: "/assets/images/events/past/600_527163697.webp"
     alt: event cover
   link:
-    path: https://www.meetup.com/women-coding-community/events/307017258/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/MPSJ_z2hUtI
+    title: Watch recording
+    target: _blank
   uid: "wcc_annual_mentorship_program_launch_20250409"
 
 - title: |
@@ -903,12 +1336,8 @@
   speaker: ""
   time: 6:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/d/2/8/600_526836136.webp"
+    path: "/assets/images/events/past/600_526836136.webp"
     alt: event cover
-  link:
-    path: https://www.meetup.com/women-coding-community/events/306774768/
-    title: View meetup event
-    target: _target
   uid: "wir_x_wcc:_finding_your_voice_in_tech_20250416"
 
 - title: |
@@ -924,12 +1353,8 @@
   speaker: "Julia Babahina"
   time: 7:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/a/3/c/600_526899484.webp"
+    path: "/assets/images/events/past/600_526899484.webp"
     alt: event cover
-  link:
-    path: https://www.meetup.com/women-coding-community/events/306828123/
-    title: View meetup event
-    target: _target
   uid: "from_contacts_to_careers:_the_power_of_networking_in_tech_20250418"
 
 - title: |
@@ -945,13 +1370,66 @@
   speaker: "Busra Ecem Sakar"
   time: 7:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/c/5/600_527162501.webp"
+    path: "/assets/images/events/past/600_527162501.webp"
     alt: event cover
   link:
-    path: https://www.meetup.com/women-coding-community/events/307093944/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/SpVxuRJ3Qew
+    title: Watch recording
+    target: _blank
   uid: "sql_challenge_completion_-_celebration_event_20250430"
+
+- title: "\U0001F525 Learn LLM Engineering Together with Women Coding Community! \U0001F525\n"
+  description: "12 weeks | 6 topics | 50+ hours of learning | 1 final project Women Coding Community is excited to invite you to join our upcoming Study Group for the \u201CLarge Language Model Engineering Essentials\u201D Cohort \u2014 originally organised by Nebius AI. We\u2019re joining their program together so we can learn, share, and stay motivated as a community! Check out their online course.\n"
+  category_style: tech-talk
+  uid: "\U0001F525_learn_llm_engineering_together_with_women_coding_community!_\U0001F525_20250507"
+  category_name: Tech Talk
+  date: WED, MAY 7, 2025
+  expiration: "20250507"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527405587.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/3sboKs0BPuo
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Book Club: Atomic Habits
+  description: "\"No matter your goals, Atomic Habits offers a proven framework for improving\u2014every day.\n"
+  category_style: book-club
+  uid: "book_club:_atomic_habits_20250512"
+  category_name: Book Club
+  date: MON, MAY 12, 2025
+  expiration: "20250512"
+  host: "Silke Nodwell and Prabha Venkatesh"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527149171.jpeg"
+    alt: WCC event image
+
+- title: |
+    Recruiter Secrets: Get Noticed, Get Hired, and Build Lasting Career Connections
+  description: |
+    Ever wondered what recruiters really look for in candidates? Want to stop getting ghosted and start getting headhunted? Join us for an exclusive insider session with Katelin, a seasoned recruiter who will share real-world insights from the hiring frontline. Whether you're actively job-hunting or planning your next career move, this session will empower you with practical strategies to stand out and stay connected.
+  category_style: career-club
+  uid: "recruiter_secrets:_get_noticed_get_hired_and_build_lasting_career_connections_20250522"
+  category_name: Career Club
+  date: THU, MAY 22, 2025
+  expiration: "20250522"
+  host: "Julia Babahina"
+  speaker: "Katelin Lovell"
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527951356.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/uRww4AzgzqE
+    title: Watch recording
+    target: _blank
 
 - title: |
     TDD Fundamentals & JavaScript Testing Tools
@@ -967,13 +1445,47 @@
   speaker: "Wilson Adenuga"
   time: 9:00 PM BST
   image:
-    path: "http://secure.meetupstatic.com/photos/event/4/5/7/d/highres_527957789.webp"
+    path: "/assets/images/events/past/highres_527957789.webp"
     alt: Frontend TDD with React cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/307827272
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/yEa5crrb_zA
+    title: Watch recording
+    target: _blank
   uid: "tdd_fundamentals__javascript_testing_tools_20250524"
+
+- title: "How to create app designs users can\u2019t stop sharing"
+  description: |
+    Find out what makes certain app features go viral while others fall flat. Learn how Strava and Spotify Wrapped use personal data storytelling, strategic visual cues, and interactive elements to trigger real emotions and drive viral sharing. This session cuts through generic advice to deliver actionable insights for creating app experiences that spark organic growth.
+  category_style: tech-talk
+  uid: "how_to_create_app_designs_users_can\u2019t_stop_sharing_20250526"
+  category_name: Tech Talk
+  date: MON, MAY 26, 2025
+  expiration: "20250526"
+  host: "Silke Nodwell"
+  speaker: "Arina Lopatina"
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527706644.jpeg"
+    alt: WCC event image
+
+- title: |
+    Crush Your Tech Career Goals + Celebrate 1 Year with WCC!
+  description: "We're Turning 1 \u2013 Come Celebrate With Us! It\u2019s been an amazing year of growth, empowerment, and building a strong tech community \u2014 and we\u2019re just getting started!\n"
+  category_style: tech-talk
+  uid: "crush_your_tech_career_goals_+_celebrate_1_year_with_wcc!_20250529"
+  category_name: Tech Talk
+  date: THU, MAY 29, 2025
+  expiration: "20250529"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 8:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527865075.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/BEC0g0KJ0eQ
+    title: Watch recording
+    target: _blank
 
 - title: |
     Frontend TDD with React
@@ -989,13 +1501,51 @@
   speaker: "Wilson Adenuga"
   time: 9:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/4/b/c/highres_528009404.webp"
+    path: "/assets/images/events/past/highres_528009404.webp"
     alt: Frontend TDD with React cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/307885148/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/S_7AWWUGQPg
+    title: Watch recording
+    target: _blank
   uid: "frontend_tdd_with_react_20250531"
+
+- title: LeetCode Summer Bootcamp Launch
+  description: |
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp_launch_20250531"
+  category_name: Tech Talk
+  date: SAT, MAY 31, 2025
+  expiration: "20250531"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 10:00 AM to 12:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_527313014.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/RQbwQHGwrv8
+    title: Watch recording
+    target: _blank
+
+- title: System Design Study Group Launch
+  description: |
+    Ready to ace System Design Interviews? The Women Coding Community invites you to an empowering weekly System Design Study Group! This is your chance to master scalable system design, crack interviews at top tech companies, and grow alongside a like-minded, supportive group of women in tech. Spots are limited! RSVP NOW!
+  category_style: tech-talk
+  uid: "system_design_study_group_launch_20250601"
+  category_name: Tech Talk
+  date: SUN, JUN 1, 2025
+  expiration: "20250601"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 7:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528150904.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/Owwx1FroCGg
+    title: Watch recording
+    target: _blank
 
 - title: |
     Backend TDD with Node.js
@@ -1011,34 +1561,32 @@
   speaker: "Wilson Adenuga"
   time: 9:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/5/1/8/highres_528009496.webp"
+    path: "/assets/images/events/past/highres_528009496.webp"
     alt: Backend TDD with Node.js cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/307885228
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/WOhqua9qEHI
+    title: Watch recording
+    target: _blank
   uid: "backend_tdd_with_node.js_20250607"
 
-- title: |
-    LeetCode Summer Bootcamp Week 2
+- title: LeetCode Summer Bootcamp Week 1
   description: |
-    Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
-    Running every week for 12 weeks!
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
   category_style: tech-talk
+  uid: "leetcode_summer_bootcamp_week_1_20250607"
   category_name: Tech Talk
   date: SAT, JUN 7, 2025
   expiration: "20250607"
   host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
   speaker: ""
-  time: 10:00 AM BST
+  time: 10:00 AM to 12:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/a/2/8/highres_528239944.webp"
-    alt: Event cover photo
+    path: "/assets/images/events/past/highres_528239944.jpeg"
+    alt: WCC event image
   link:
-    path: https://docs.google.com/forms/d/e/1FAIpQLSe6SgBuVDRifGSnehHf9I0YxAFj5LfZKyHj2eOox8zjx5ukuQ/viewform
-    title: Register for event
-    target: _target
-  uid: "leetcode_summer_bootcamp_week_2_20250607"
+    path: https://youtu.be/vRWXyLCppGA
+    title: Watch recording
+    target: _blank
 
 - title: "Defining System Requirements \u2014 A System Design Deep Dive (Part 1 of 2)\n"
   description: "Whether you're preparing for system design interviews or architecting production-grade systems, being able to clearly define what your system must do \u2014 and under what constraints \u2014 is what separates good engineers from great ones.\nThis two-part series will guide you through both foundational and advanced aspects of defining system requirements in real-world scenarios.\n"
@@ -1050,13 +1598,31 @@
   speaker: "Shailaja Koppu and Lilia Rafikova"
   time: 6:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/7/b/3/highres_528322451.webp"
+    path: "/assets/images/events/past/highres_528322451.webp"
     alt: Event cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/308233705/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/jtu6WuEYeog
+    title: Watch recording
+    target: _blank
   uid: "defining_system_requirements_\u2014_a_system_design_deep_dive_(part_1_of_2)_20250609"
+
+- title: "\U0001F525 Learn LLM Engineering Together (5th session) with Women Coding Community  \U0001F525\n"
+  description: "12 week | 6 topics | 50+ hours of learning | 1 final project Women Coding Community invites you to the fifth session of our Study Group for the \u201CLarge Language Model Engineering Essentials\u201D Cohort by Nebius AI. We\u2019re learning and growing together as a community! What\u2019s in store? This study group is designed to support you wherever you are in the \"Large Language Model Engineering Essentials\" program.\n"
+  category_style: tech-talk
+  uid: "\U0001F525_learn_llm_engineering_together_(5th_session)_with_women_coding_community_\U0001F525_20250610"
+  category_name: Tech Talk
+  date: TUE, JUN 10, 2025
+  expiration: "20250610"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 7:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528369245.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/t0HqQ8_90II
+    title: Watch recording
+    target: _blank
 
 - title: |
     Advanced TDD Practices & Real-world Application
@@ -1072,13 +1638,32 @@
   speaker: "Wilson Adenuga"
   time: 9:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/5/d/7/highres_528009687.webp"
+    path: "/assets/images/events/past/highres_528009687.webp"
     alt: Event cover photo
   link:
-    path: https://www.meetup.com/women-coding-community/events/307885337/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/4u_IzhN5mow
+    title: Watch recording
+    target: _blank
   uid: "advanced_tdd_practices__real-world_application_20250614"
+
+- title: LeetCode Summer Bootcamp Week 2
+  description: |
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp_week_2_20250614"
+  category_name: Tech Talk
+  date: SAT, JUN 14, 2025
+  expiration: "20250614"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 10:00 AM to 12:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528239944.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/WK1rP49HgrA
+    title: Watch recording
+    target: _blank
 
 - title: "Defining System Requirements \u2014 A System Design Deep Dive (Part 2 of 2)\n"
   description: |
@@ -1091,12 +1676,12 @@
   speaker: "Shailaja Koppu, Liliiia Rafikova"
   time: 06:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/7/3/6/600_528502326.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528502326.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308462205/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/X3AuxJDZnuw
+    title: Watch recording
+    target: _blank
   uid: "defining_system_requirements_\u2014_a_system_design_deep_dive_(part_2_of_2)_20250615"
 
 - title: LeetCode Summer Bootcamp Week 3
@@ -1110,13 +1695,71 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/a/2/8/600_528239944.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528239944.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308136053/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/3F1UwU8PY5k
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp_week_3_20250621"
+
+- title: |
+    Availability, Consistency & the CAP Theorem
+  description: "Designing resilient distributed systems starts with mastering the core trade-offs between Consistency, Availability, and Partition Tolerance. In this hands-on session, we\u2019ll break down the CAP Theorem, explore real-world CP vs AP system designs, and dive into consistency and availability patterns every engineer should understand.\n"
+  category_style: tech-talk
+  uid: "availability_consistency__the_cap_theorem_20250622"
+  category_name: Tech Talk
+  date: SUN, JUN 22, 2025
+  expiration: "20250622"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 7:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528600805.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/b2Xk1chaZl8
+    title: Watch recording
+    target: _blank
+
+- title: LeetCode Summer Bootcamp Week 4
+  description: |
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp_week_4_20250628"
+  category_name: Tech Talk
+  date: SAT, JUN 28, 2025
+  expiration: "20250628"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 10:00 AM to 12:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528239944.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/Xrrr-SdmUIE
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Smart Data Distribution: Partitioning, Hashing & Indexing at Scale
+  description: |
+    System Design Deep Dive - Smart Data Distribution: Partitioning, Hashing & Indexing at Scale Join us for a deep dive into the core building blocks of scalable systems: data partitioning, consistent hashing, and indexing. Whether you're designing distributed databases, caching systems, or high-performance services, understanding how data is stored, routed, and retrieved efficiently is essential.
+  category_style: tech-talk
+  uid: "smart_data_distribution:_partitioning_hashing__indexing_at_scale_20250629"
+  category_name: Tech Talk
+  date: SUN, JUN 29, 2025
+  expiration: "20250629"
+  host: ""
+  speaker: ""
+  time: 6:00 PM to 7:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528754562.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/DAYCopvaeXU
+    title: Watch recording
+    target: _blank
 
 - title: |
     Book Club: Fundamentals of Data Engineering
@@ -1130,13 +1773,33 @@
   speaker: "Lasha Dolenjashvili"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/1/f/c/1/600_528368129.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528368129.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/307781742/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/WeRgeYcpbM8
+    title: Watch recording
+    target: _blank
   uid: "book_club:_fundamentals_of_data_engineering_20250630"
+
+- title: |
+    LeetCode Summer Bootcamp: Medium Level Week 1
+  description: |
+    Join our term for a Mid Level Program! You can earn certificate by signing up right now and solve tasks with us in the next 4 weeks! Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously?
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp:_medium_level_week_1_20250705"
+  category_name: Tech Talk
+  date: SAT, JUL 5, 2025
+  expiration: "20250705"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 10:00 AM to 12:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528786464.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/iVzpP3KQJIg
+    title: Watch recording
+    target: _blank
 
 - title: |
     Mentorship Check-In | How is Your Journey Going? (WCC Mentorship Programme 2025)
@@ -1150,13 +1813,87 @@
   speaker: ""
   time: 08:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/7/f/3/600_528419379.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528419379.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308368038/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/-eM3XtLNC0k
+    title: Watch recording
+    target: _blank
   uid: "mentorship_check-in_|_how_is_your_journey_going?_(wcc_mentorship_programme_2025)_20250708"
+
+- title: |
+    LeetCode Summer Bootcamp: Medium Level Week 2
+  description: |
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp:_medium_level_week_2_20250712"
+  category_name: Tech Talk
+  date: SAT, JUL 12, 2025
+  expiration: "20250712"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 10:00 AM to 12:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528786509.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/iaJ6D3HWV0M
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Scaling Smart: Deep Dive into Consistent Hashing (Continued) & Advanced Indexing
+  description: "In this technical session, we\u2019ll continue our deep dive into Consistent Hashing, exploring advanced strategies and practical design patterns used in distributed systems to achieve scalability and resilience. We'll also explore the wide landscape of Indexing strategies that power efficient data access \u2014 from foundational approaches to specialized techniques used in high-performance systems.\n"
+  category_style: tech-talk
+  uid: "scaling_smart:_deep_dive_into_consistent_hashing_(continued)__advanced_indexing_20250713"
+  category_name: Tech Talk
+  date: SUN, JUL 13, 2025
+  expiration: "20250713"
+  host: "Rajashree Munoli"
+  speaker: "Shailaja Koppu"
+  time: 6:00 PM to 7:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528888922.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/KZ65VZmaqBY
+    title: Watch recording
+    target: _blank
+
+- title: |
+    Data Careers Evening with Michelin: Mock Interviews & HR Tips
+  description: "The Women Coding Community is excited to partner with the Michelin Data Team for a special evening of career insights, networking, and professional development in the data field. This unique event will feature two standout sessions: A career-focused talk by Michelin\u2019s HR Director, offering practical advice on navigating today\u2019s job market, especially for women in data and tech.\n"
+  category_style: tech-talk
+  uid: "data_careers_evening_with_michelin:_mock_interviews__hr_tips_20250716"
+  category_name: Tech Talk
+  date: WED, JUL 16, 2025
+  expiration: "20250716"
+  host: ""
+  speaker: ""
+  time: 3:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_528784618.jpeg"
+    alt: WCC event image
+
+- title: |
+    LeetCode Summer Bootcamp: Medium Level Week 3
+  description: |
+    Do you always feel frustrated by upcoming coding interviews? Do you feel overwhelmed by opening books and platforms to practice coding questions while trying to look at too many topics simultaneously? Our intensive Summer Coding Bootcamp: From Zero to Hero! is designed to equip you with the essential knowledge and problem-solving techniques to confidently tackle even the most challenging coding interviews.
+  category_style: tech-talk
+  uid: "leetcode_summer_bootcamp:_medium_level_week_3_20250719"
+  category_name: Tech Talk
+  date: SAT, JUL 19, 2025
+  expiration: "20250719"
+  host: "Irina Kamalova, Lilia Rafikova and Nonna Shakhova"
+  speaker: ""
+  time: 11:00 AM to 1:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_529060051.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/mrJKnXSiKXM
+    title: Watch recording
+    target: _blank
 
 - title: |
     LeetCode Summer Bootcamp: Medium Level Week 4
@@ -1170,12 +1907,12 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/1/9/8/0/600_528786528.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528786528.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308581301/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/TY7XLM7jxfA
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp:_medium_level_week_4_20250726"
 
 - title: |
@@ -1190,12 +1927,12 @@
   speaker: "Shailaja Koppu"
   time: 06:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/e/a/0/2/600_529139906.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529139906.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310007990/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/52xgpMeyiD8
+    title: Watch recording
+    target: _blank
   uid: "traffic_management_demystified:_load_balancers__reverse_proxies_explained_20250727"
 
 - title: |
@@ -1210,12 +1947,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/0/9/c/600_528881116.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528881116.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308829686/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/ZUlSTu1-kvU
+    title: Watch recording
+    target: _blank
   uid: "book_club:_never_eat_alone_20250728"
 
 - title: |
@@ -1230,12 +1967,12 @@
   speaker: "Airat Yusuff"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/7/7/4/600_528874676.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528874676.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308819145/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Zzrt67Ukk80
+    title: Watch recording
+    target: _blank
   uid: "prepare_ahead_for_a_successful_application:_an_aws_community_builders_workshop_20250729"
 
 - title: "\U0001F3A4 Redefining Influence for Women in Tech"
@@ -1248,12 +1985,12 @@
   speaker: "Rajani Rao, Principal Engineer, Principal Technologist & Women Coding Community Co-Founder"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/d/3/3/600_528936147.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_528936147.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/308918302/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/TbNBrv8Bjes
+    title: Watch recording
+    target: _blank
   uid: "\U0001F3A4_redefining_influence_for_women_in_tech_20250731"
 
 - title: |
@@ -1268,12 +2005,12 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/6/2/5/600_529178437.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529178437.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310058272/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/YupUufr5Nng
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp:_hard_level_week_1_20250802"
 
 - title: |
@@ -1288,13 +2025,32 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/6/2/5/600_529178437.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529178437.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310058284/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/oeUtIHZtXvo
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp:_hard_level_week_2_20250809"
+
+- title: |
+    System Design : Building a Distributed Message Queue
+  description: "Message queues are the backbone of modern distributed systems \u2014 enabling decoupling, scalability, and fault tolerance across microservices and large-scale platforms. In this session, we\u2019ll explore how to design a Distributed Message Queue from the ground up. Whether you\u2019re prepping for system design interviews or building production-grade infrastructure, this talk will give you a solid foundation.\n"
+  category_style: tech-talk
+  uid: "system_design_:_building_a_distributed_message_queue_20250810"
+  category_name: Tech Talk
+  date: SUN, AUG 10, 2025
+  expiration: "20250810"
+  host: "Rajani Rao"
+  speaker: "Shailaja Koppu"
+  time: 6:00 PM to 7:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_529421076.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/FqZBKvHfrtk
+    title: Watch recording
+    target: _blank
 
 - title: |
     LeetCode Summer Bootcamp: Hard Level Week 3
@@ -1308,12 +2064,12 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/6/2/5/600_529178437.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529178437.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310058286/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/1xlpMubyz0I
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp:_hard_level_week_3_20250816"
 
 - title: |
@@ -1328,13 +2084,51 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/6/2/5/600_529178437.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529178437.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310058289/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/fyUyanUynl0
+    title: Watch recording
+    target: _blank
   uid: "leetcode_summer_bootcamp:_hard_level_week_4_20250823"
+
+- title: |
+    System Design : Distributed Message Queue (Part 2)
+  description: |
+    In our last session, we began designing a Distributed Message Queue but ran out of time before covering some critical aspects.
+  category_style: tech-talk
+  uid: "system_design_:_distributed_message_queue_(part_2)_20250824"
+  category_name: Tech Talk
+  date: SUN, AUG 24, 2025
+  expiration: "20250824"
+  host: "Rajani Rao"
+  speaker: "Shailaja Koppu"
+  time: 6:00 PM to 7:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_529693041.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/EMxh_yNGR58
+    title: Watch recording
+    target: _blank
+
+- title: "\U0001F680 Level Up Your CV: Refresh. Revamp. Rise.\n"
+  description: "Transform your resume, get expert feedback, and boost your confidence \u2014 all in one power-packed online session! Your CV is your ticket to new opportunities \u2014 but is it truly showing the best of you? Whether you\u2019re chasing your first tech role, aiming for a promotion, or ready for a career leap, this online CV Clinic will help you turn your resume into a job-winning story.\n"
+  category_style: tech-talk
+  uid: "\U0001F680_level_up_your_cv:_refresh._revamp._rise._20250827"
+  category_name: Tech Talk
+  date: WED, AUG 27, 2025
+  expiration: "20250827"
+  host: ""
+  speaker: ""
+  time: 7:00 PM to 9:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_529570185.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/Gcc9QYt2o1I
+    title: Watch recording
+    target: _blank
 
 - title: |
     LeetCode Summer Bootcamp: Advanced Level Week 1
@@ -1348,13 +2142,28 @@
   speaker: ""
   time: 10:00 AM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/6/5/6/600_529178486.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310058298/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_529178486.jpeg"
+    alt: WCC event image
   uid: "leetcode_summer_bootcamp:_advanced_level_week_1_20250830"
+
+- title: |
+    Designing an S3-Like Object Storage System
+  description: "Curious how Amazon S3 and similar systems store billions of objects reliably and efficiently? Join us for a deep dive into the world of object-oriented storage, where we\u2019ll break down the architecture, trade-offs, and design patterns behind scalable storage systems.\n"
+  category_style: tech-talk
+  uid: "designing_an_s3-like_object_storage_system_20250907"
+  category_name: Tech Talk
+  date: SUN, SEP 7, 2025
+  expiration: "20250907"
+  host: "Rajani Rao"
+  speaker: "Shailaja Koppu"
+  time: 6:00 PM to 7:30 PM BST
+  image:
+    path: "/assets/images/events/past/highres_529899892.jpeg"
+    alt: WCC event image
+  link:
+    path: https://youtu.be/ySZ2Q9b-5ZQ
+    title: Watch recording
+    target: _blank
 
 - title: |
     Mentorship Check-In: Share, Reflect, Grow
@@ -1367,12 +2176,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/6/2/f/7/600_529945335.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_529945335.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/310809202/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/gG8cCXS_Xzk
+    title: Watch recording
+    target: _blank
   uid: "mentorship_check-in:_share_reflect_grow_20250925"
 
 - title: |
@@ -1387,12 +2196,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/6/8/7/600_529654439.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310192375/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_529654439.jpeg"
+    alt: WCC event image
   uid: "prompt_engineering_book_club__networking_challenge_highlights_20250929"
 
 - title: |
@@ -1407,12 +2212,12 @@
   speaker: "Jane Pitt"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/c/2/e/d/600_530209901.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530209901.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311050644/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/An1lZvvjd40
+    title: Watch recording
+    target: _blank
   uid: "microsoft_certifications:_an_overview_20251001"
 
 - title: |
@@ -1426,12 +2231,8 @@
   speaker: ""
   time: 05:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/e/e/600_529442542.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310345118/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_529442542.jpeg"
+    alt: WCC event image
   uid: "business_career__motherhood_20251008"
 
 - title: "\U0001F331 Journey into Green Coding: One Thoughtful Commit at a Time \U0001F4BB\n"
@@ -1444,12 +2245,12 @@
   speaker: "Thuyet (Tia) Nguyen"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/7/4/9/600_530446921.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530446921.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311271028/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/ra_y0GOegKQ
+    title: Watch recording
+    target: _blank
   uid: "\U0001F331_journey_into_green_coding:_one_thoughtful_commit_at_a_time_\U0001F4BB_20251015"
 
 - title: |
@@ -1464,12 +2265,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/3/5/8/600_529753144.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310632213/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_529753144.jpeg"
+    alt: WCC event image
   uid: "october_book_club_(soft_skills_month)_20251027"
 
 - title: |
@@ -1484,12 +2281,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/c/b/7/600_530324215.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310632213/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_530324215.jpeg"
+    alt: WCC event image
   uid: "book_club:_wild_courage_20251027"
 
 - title: Redefining the Product Design Landscape with AI and Human Intuition
@@ -1502,12 +2295,12 @@
   speaker: "Afolake Odubote"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/2/c/9/600_530505769.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530505769.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311327586/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/XoX-yD-YsTE
+    title: Watch recording
+    target: _blank
   uid: "redefining_the_product_design_landscape_with_ai_and_human_intuition_20251030"
 
 - title: |
@@ -1522,12 +2315,12 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/4/5/a/a/600_530597834.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530597834.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311309899/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/8kW_SejjZdQ
+    title: Watch recording
+    target: _blank
   uid: "vibe_coding:_the_future_of_building_with_ai_20251104"
 
 - title: |
@@ -1542,12 +2335,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/8/8/c/600_530730860.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530730860.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311429083/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Lx2tXq6bpz8
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_ai_fundamentals_llm_apis_20251105"
 
 - title: |
@@ -1562,12 +2355,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/d/9/3/600_531131667.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531131667.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311861053/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/CvbsWFsKhoI
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_prompt_engineering__techniques_20251112"
 
 - title: Writing Club
@@ -1581,12 +2374,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/e/0/9/600_530920457.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_530920457.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311706843/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Xlt5gSj0rNg
+    title: Watch recording
+    target: _blank
   uid: "writing_club_20251113"
 
 - title: Volunteering at WomenCodingCommunity
@@ -1599,12 +2392,8 @@
   speaker: ""
   time: 07:30 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/6/2/f/600_530986639.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/311715417/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_530986639.jpeg"
+    alt: WCC event image
   uid: "volunteering_at_womencodingcommunity_20251116"
 
 - title: |
@@ -1619,12 +2408,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/6/4/7/600_531286663.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531286663.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311991750/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/kzp2JTMaZVk
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_introduction_to_rag_20251119"
 
 - title: |
@@ -1639,33 +2428,9 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/f/7/5/600_530956245.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/311721631/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_530956245.jpeg"
+    alt: WCC event image
   uid: "crush_your_tech_career_goals:_an_exclusive_coaching_session_with_industry_leads_20251120"
-
-- title: |
-    November Book Club: Designing Data-Intensive Applications
-  description: |
-    This book will help you:   Peer under the hood of the systems you already use, and learn how to use and operate them more effectively  Make informed decisions by identifying the strengths and weaknesses of different tools  Navigate the trade-offs around consistency, scalability, fault tolerance, and complexity  Understand the distributed systems research upon which modern databases are built  Peek behind the scenes of major online services, and learn from their architectures  - Goodreads  If you want to have a say in the next book, please join our Slack channel progbookclub! And if you would like to volunteer, do join our volunteering channel bookclubvolunteers.
-  category_style: book-club
-  category_name: Book Club
-  date: MON, NOV 24, 2025
-  expiration: "20251124"
-  host: "Silke Nodwell and Prabha Venkatesh"
-  speaker: ""
-  time: 07:00 PM GMT
-  image:
-    path: "https://secure.meetupstatic.com/photos/event/3/4/d/b/600_529753531.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310632593/
-    title: View meetup event
-    target: _target
-  uid: "november_book_club:_designing_data-intensive_applications_20251124"
 
 - title: |
     AI Learning Series - AI Agents - Part 1 - Single Agents
@@ -1679,12 +2444,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/6/5/6/600_531286678.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531286678.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311991792/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/PzAYmI0NsQs
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_ai_agents_-_part_1_-_single_agents_20251126"
 
 - title: |
@@ -1699,12 +2464,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/e/f/b/600_531228891.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531228891.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311940956/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/EBHPuYG6Ubw
+    title: Watch recording
+    target: _blank
   uid: "christmas_coding_challenge_2025_kickoff:_unwrap_your_skills!_20251127"
 
 - title: |
@@ -1719,12 +2484,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/d/c/4/600_531375812.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531375812.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312066436/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/KXhvNT8DBcU
+    title: Watch recording
+    target: _blank
   uid: "from_brainstorm_to_beta:_accelerating_mvps_with_ai_20251202"
 
 - title: |
@@ -1739,12 +2504,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/6/9/2/600_531286738.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531286738.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311991816/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/fozP0hS1At8
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_ai_agents_-_part_2_-multi-agents_system_20251203"
 
 - title: |
@@ -1759,12 +2524,12 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/c/d/d/a/600_531232698.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531232698.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/311943683/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/n5d9Bdpzj3M
+    title: Watch recording
+    target: _blank
   uid: "volunteer_with_code_club_empower_the_next_generation_20251204"
 
 - title: |
@@ -1778,12 +2543,8 @@
   speaker: ""
   time: 06:30 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/6/6/5/600_531406693.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/312101413/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_531406693.jpeg"
+    alt: WCC event image
   uid: "year-end_celebration:_women_coding_community_20251205"
 
 - title: |
@@ -1798,12 +2559,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/a/c/e/600_531503246.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531503246.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312187011/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/f-grc7d3UJE
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_llm_evaluations__adk_agents_deployment_20251210"
 
 - title: |
@@ -1818,13 +2579,29 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/b/6/e/600_531707982.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_531707982.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312187011/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/f-grc7d3UJE
+    title: Watch recording
+    target: _blank
   uid: "ai_learning_series_-_adk_agents_evaluations__deployment_20251210"
+
+- title: |
+    November Book Club: Designing Data-Intensive Applications
+  description: |
+    This book will help you:   Peer under the hood of the systems you already use, and learn how to use and operate them more effectively  Make informed decisions by identifying the strengths and weaknesses of different tools  Navigate the trade-offs around consistency, scalability, fault tolerance, and complexity  Understand the distributed systems research upon which modern databases are built  Peek behind the scenes of major online services, and learn from their architectures  - Goodreads  If you want to have a say in the next book, please join our Slack channel progbookclub! And if you would like to volunteer, do join our volunteering channel bookclubvolunteers.
+  category_style: book-club
+  category_name: Book Club
+  date: MON, DEC 15, 2025
+  expiration: "20251215"
+  host: "Silke Nodwell and Prabha Venkatesh"
+  speaker: ""
+  time: 07:00 PM GMT
+  image:
+    path: "/assets/images/events/past/600_529753531.jpeg"
+    alt: WCC event image
+  uid: "november_book_club:_designing_data-intensive_applications_20251124"
 
 - title: |
     UPDATED Nov Book Club: Designing Data-Intensive Applications
@@ -1838,12 +2615,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/4/d/b/600_529753531.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/310632593/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_529753531.jpeg"
+    alt: WCC event image
   uid: "updated_nov_book_club:_designing_data-intensive_applications_20251215"
 
 - title: |
@@ -1857,12 +2630,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/4/2/7/8/600_531737016.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/312393688/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_531737016.jpeg"
+    alt: WCC event image
   uid: "build_better_flows_reduce_bugs_think_like_a_product_person_20260107"
 
 - title: |
@@ -1877,12 +2646,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/c/0/1/4/600_530869172.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/311641238/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_530869172.jpeg"
+    alt: WCC event image
   uid: "january_book_club:_radical_candor_20260126"
 
 - title: |
@@ -1896,12 +2661,12 @@
   speaker: "Meena Venkataraman"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/2/8/6/600_532181606.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532181606.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312820191/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/7uov6IjkXQU
+    title: Watch recording
+    target: _blank
   uid: "fireside_chat_with_meena_-_the_engineer_who_became_a_manager_20260128"
 
 - title: |
@@ -1915,12 +2680,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/4/a/0/600_532246240.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532246240.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312842063/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/WJ0fRkfBzGI
+    title: Watch recording
+    target: _blank
   uid: "devops++:_turning_green_it_ambition_into_daily_engineering_actions_20260204"
 
 - title: Java bootcamp Launch
@@ -1934,12 +2699,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/6/2/6/1/600_532285185.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532285185.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/312920485/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/5UJYHXLgR7s
+    title: Watch recording
+    target: _blank
   uid: "java_bootcamp_launch_20260205"
 
 - title: |
@@ -1954,12 +2719,12 @@
   speaker: "Adriana Zencke Zimmermann, Sonali Goel"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/4/4/9/600_532629289.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532629289.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313253178/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/Md9wpZLUBxw
+    title: Watch recording
+    target: _blank
   uid: "java_bootcamp_-_session_2_20260212"
 
 - title: Call for volunteers 2026
@@ -1973,12 +2738,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/f/c/9/600_532540905.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532540905.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313162872/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/BdQC9Zoym5c
+    title: Watch recording
+    target: _blank
   uid: "call_for_volunteers_2026_20260213"
 
 - title: |
@@ -1993,12 +2758,12 @@
   speaker: "Adriana Zencke Zimmermann, Sonali Goel"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/4/4/9/600_532629289.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532629289.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313256743/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/lHin4anPNTs
+    title: Watch recording
+    target: _blank
   uid: "java_bootcamp_-_session_3_20260219"
 
 - title: |
@@ -2013,12 +2778,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/6/e/d/600_521202733.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313052113/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_521202733.jpeg"
+    alt: WCC event image
   uid: "wcc_book_club_february:_tbd_20260223"
 
 - title: |
@@ -2033,12 +2794,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/3/6/f/c/600_532454076.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313052113/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_532454076.jpeg"
+    alt: WCC event image
   uid: "wcc_book_club:_ai_engineering_by_chip_huyen_20260223"
 
 - title: |
@@ -2053,12 +2810,8 @@
   speaker: "Adriana Zencke Zimmermann, Sonali Goel"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/4/4/9/600_532629289.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313256761/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_532629289.jpeg"
+    alt: WCC event image
   uid: "java_bootcamp_-_session_4_20260226"
 
 - title: |
@@ -2074,12 +2827,8 @@
   speaker: "Adriana Zencke Zimmermann, Sonali Goel"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/4/4/9/600_532629289.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313256771/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_532629289.jpeg"
+    alt: WCC event image
 
 - title: |
     Java Bootcamp: Vibe Coding with AI Agents & MCP
@@ -2094,36 +2843,12 @@
   speaker: ""
   time: 06:30 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/4/a/2/600_532941666.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313257077/
-    title: View meetup event
-    target: _target
-    resources:
-      presentation:
-      - https://docs.google.com/presentation/d/1qIiJUr6Lr9io3n3EbFFPiGMpOYdIrM6H/edit?slide=id.p1#slide=id.p1
-      youtube: https://youtu.be/K6Vr4oMHuEI
-
-- title: |
-    Java Bootcamp: Vibe Coding with AI Agents & MCP
-  description: |
-    Join us for Java Bootcamp: Vibe Coding with AI Agents & MCP.
-  category_style: tech-talk
-  uid: "evt-A7rB2kZAY5QTo6U@events.lu.ma"
-  category_name: Tech Talk
-  date: THU, MAR 12, 2026
-  expiration: "20260312"
-  host: "Women Coding Community & Encode Club"
-  speaker: ""
-  time: 07:00 PM GMT
-  image:
-    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/w0/73fbfefc-3dec-4270-ba4b-2db03acd373d.png"
+    path: "/assets/images/events/past/600_532941666.jpeg"
     alt: WCC event image
   link:
-    path: https://luma.com/yk3zfodr
-    title: View event
-    target: _target
+    path: https://youtu.be/K6Vr4oMHuEI
+    title: Watch recording
+    target: _blank
 
 - title: |
     Java Bootcamp: The Grand Finale Hack Hour
@@ -2138,16 +2863,8 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/4/0/7/600_532957895.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313574241/
-    title: View meetup event
-    target: _target
-    resources:
-      presentation:
-      - https://docs.google.com/presentation/d/1GzJ5OlceIw-fZt6ptiQQY1OgiXxJWv_LKSTZKgBE3uQ/edit?slide=id.p1#slide=id.p1
-      youtube: https://www.youtube.com/watch?v=x7Fz8BvZb_Q
+    path: "/assets/images/events/past/600_532957895.jpeg"
+    alt: WCC event image
 
 - title: |
     Vibe Coding in London: Java, AI Agents & MCP Hands-On
@@ -2162,12 +2879,12 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/d/6/c/600_533072108.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533072108.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313681243/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/x7Fz8BvZb_Q
+    title: Watch recording
+    target: _blank
 
 - title: |
     Own your voice: Assertive Communication for Women in Tech
@@ -2181,12 +2898,12 @@
   speaker: "Yasuko Ohtake"
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/f/a/b/600_532840875.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532840875.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313463081/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/t0exrhw91JQ
+    title: Watch recording
+    target: _blank
 
 - title: |
     2026 International Women's Day Celebration - Feast, Talks & Tech Community
@@ -2201,12 +2918,8 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/2/e/0/e/600_533231790.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/313538360/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_533231790.jpeg"
+    alt: WCC event image
 
 - title: Design Patterns Course
   description: |
@@ -2220,12 +2933,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/d/b/1/600_533063985.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533063985.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313672586/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/arEMksc0WTw
+    title: Watch recording
+    target: _blank
 
 - title: |
     March Book Club: AI Engineering part 2 and Showcase
@@ -2240,12 +2953,27 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/0/d/7/600_532888887.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_532888887.jpeg"
+    alt: WCC event image
+
+- title: Design Patterns Course
+  description: |
+    Join Women Coding Community for our next session on design patterns! In this series of events, we will explore popular design patterns and their implementations in Python and Java, using "Head First Design Patterns" as our reference book. After covering the key concepts, we will examine how the patterns have evolved to support modern architectures (distributed systems and microservices).
+  category_style: tech-talk
+  uid: "design_patterns_course_20260331"
+  category_name: Tech Talk
+  date: TUE, MAR 31, 2026
+  expiration: "20260331"
+  host: "Irina Kamalova"
+  speaker: ""
+  time: 7:00 PM to 8:00 PM BST
+  image:
+    path: "/assets/images/events/past/highres_533196011.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313316083/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/YzzIZdM5gL8
+    title: Watch recording
+    target: _blank
 
 - title: |
     From Idea to Execution: The Clarity of Building With Purpose
@@ -2260,12 +2988,12 @@
   speaker: "Ezinne Jennifer Aruma"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/7/d/6/d/600_533072109.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533072109.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313608754/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/0gzSQVSufF0
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -2279,12 +3007,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/d/e/8/600_533484040.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533484040.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314059178/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/l4aNKGuhHFk
+    title: Watch recording
+    target: _blank
 
 - title: "Capacity Planning \u2013 The Math in System Design"
   description: |
@@ -2298,12 +3026,12 @@
   speaker: "Amita Singh"
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/6/8/5/8/600_533426712.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533426712.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/313858697/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/PRwvSqftgsY
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -2317,12 +3045,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/d/f/7/600_533484055.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533484055.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314060351/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/PDcxWZyDfnc
+    title: Watch recording
+    target: _blank
 
 - title: Mentorship Program Launch 2026
   description: "We\u2019re excited to invite you to the official launch of the Women Coding Community (WCC) Annual Mentorship Program 2026! Whether you\u2019re an aspiring mentee, an experienced mentor, or simply curious about how mentorship can accelerate your growth  this event is for you.\n"
@@ -2335,12 +3063,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/7/c/0/600_533738848.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533738848.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314322474/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/M-9VPk281T4
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -2354,12 +3082,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/2/d/d/600_533921693.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533921693.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314404011/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/PHsnyPqhLLc
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -2373,12 +3101,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/2/d/0/600_533921680.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533921680.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314404622/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/AGyFPgu9N6o
+    title: Watch recording
+    target: _blank
 
 - title: Design Patterns Course
   description: |
@@ -2392,12 +3120,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/2/d/0/600_533921680.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533921680.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314757864/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/vusatKN7cUA
+    title: Watch recording
+    target: _blank
 
 - title: |
     May Book Club: Deep Work - Rules for Focused Success in a Distracted World
@@ -2412,12 +3140,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/8/6/1/600_533794913.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/314369910/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_533794913.jpeg"
+    alt: WCC event image
 
 - title: Design Patterns Course
   description: |
@@ -2431,12 +3155,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/a/2/d/0/600_533921680.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_533921680.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/314864565/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/XNSqjHFD9Js
+    title: Watch recording
+    target: _blank
 
 - title: |
     May Book Club: Deep Work (Rescheduled)
@@ -2451,12 +3175,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/8/6/1/600_533794913.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/314920387/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_533794913.jpeg"
+    alt: WCC event image
 
 - title: |
     Career & Motherhood: Overcoming Challenges with Davina Schonle
@@ -2471,12 +3191,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/b/9/e/5/600_534527589.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/315060428/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_534527589.jpeg"
+    alt: WCC event image
 
 - title: |
     Jun/July Book Club: Dare to Lead (updated)
@@ -2491,12 +3207,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/8/9/f/0/600_533795312.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/314370379/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_533795312.jpeg"
+    alt: WCC event image
 
 - title: |
     From Prompts to Harness: Agent Skills
@@ -2511,12 +3223,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/9/1/9/600_535142329.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_535142329.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/315585716/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/BpTD8cYJbhQ
+    title: Watch recording
+    target: _blank
 
 - title: |
     Tools & Boundaries: MCP, Plugins, Permissions, Hooks
@@ -2531,12 +3243,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/2/b/0/600_535553936.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_535553936.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/316023624/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/QaxcGHPQg5g
+    title: Watch recording
+    target: _blank
 
 - title: |
     Small Models in Practice: Gemma 4, Four Ways
@@ -2551,12 +3263,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/f/e/2/600_536037314.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_536037314.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/316459100/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/JkawtzdsOrY
+    title: Watch recording
+    target: _blank
 
 - title: |
     Sep Book Club: Head First Software Architecture
@@ -2571,12 +3283,8 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/d/9/9/4/600_535735700.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/316178199/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_535735700.jpeg"
+    alt: WCC event image
 
 - title: |
     Architect, Mentor & Learn: Join the WCC Platform Open Source Projects
@@ -2591,12 +3299,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/1/b/d/2/600_536227122.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_536227122.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/316602114/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/nd8jS2a7Jek
+    title: Watch recording
+    target: _blank
 
 - title: |
     Sub-Agents & Specialisation
@@ -2611,12 +3319,12 @@
   speaker: ""
   time: 07:00 PM BST
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/5/1/5/600_536601781.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_536601781.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/316974596/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/45j4SIsWhSk
+    title: Watch recording
+    target: _blank
 
 - title: |
     WCC Anniversary: Celebrating Success
@@ -2630,12 +3338,8 @@
   speaker: ""
   time: 06:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/6/0/0/e/600_536364590.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/316755568/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_536364590.jpeg"
+    alt: WCC event image
 
 - title: |
     November Book Club: Lean In
@@ -2650,12 +3354,8 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/6/9/5/5/600_536546965.jpeg"
-    alt: WCC Meetup event image
-  link:
-    path: https://www.meetup.com/women-coding-community/events/316838317/
-    title: View meetup event
-    target: _target
+    path: "/assets/images/events/past/600_536546965.jpeg"
+    alt: WCC event image
 
 - title: |
     AI in the SDLC & CI/CD
@@ -2670,12 +3370,12 @@
   speaker: ""
   time: 07:00 PM GMT
   image:
-    path: "https://secure.meetupstatic.com/photos/event/5/4/b/c/600_537081692.jpeg"
-    alt: WCC Meetup event image
+    path: "/assets/images/events/past/600_537081692.jpeg"
+    alt: WCC event image
   link:
-    path: https://www.meetup.com/women-coding-community/events/317373732/
-    title: View meetup event
-    target: _target
+    path: https://youtu.be/JOjdaGpOLAg
+    title: Watch recording
+    target: _blank
 
 - title: "\U0001F384 Christmas Coding Challenge 2026: Kick-Off Call\n"
   description: "Join us for \U0001F384 Christmas Coding Challenge 2026: Kick-Off Call.\n"
@@ -2691,9 +3391,9 @@
     path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p3/f57118cb-40b4-464d-bfcb-e863c25375f7.png"
     alt: WCC event image
   link:
-    path: https://luma.com/iripdumd
-    title: View event
-    target: _target
+    path: https://youtu.be/auKT-lky9g0
+    title: Watch recording
+    target: _blank
 
 - title: |
     Book Club: Foundations for Keeping AI Responsible

@@ -21,10 +21,12 @@
             <p>{{ event.description }}</p> 
         </div>
         <div class="card-footer col-12">
+            {% if event.link and event.link.path %}
             <a href="{{ event.link.path }}" target="{{ event.link.target }}" class="btn btn-outline-primary event-footer-btn">
                 {{event.link.title }}
                 <span class="material-symbols-outlined ml-1">ungroup</span>
             </a>
+            {% endif %}
 
             {% if event.resources %}
                 <div class="event-resources">
