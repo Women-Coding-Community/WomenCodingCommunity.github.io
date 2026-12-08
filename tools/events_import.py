@@ -1,3 +1,4 @@
+import json
 import logging
 import re
 import unicodedata
@@ -14,6 +15,7 @@ LUMA_ICAL_URL = "https://api.lu.ma/ics/get?entity=calendar&id=cal-4v8EWQxKVHcq5C
 LUMA_ICAL_FILE = "files/luma.ics"
 LONDON_TIMEZONE = ZoneInfo("Europe/London")
 DEFAULT_EVENT_IMAGE = "/assets/images/events/default.jpg"
+COMMUNITY_HOST_NAME = "Women Coding Community"
 
 # Banner paths
 CODING_CLUB_BANNER = "/assets/images/events/event-coding-club-3.jpg"
@@ -174,19 +176,8 @@ def get_formatted_event_description(event_desc: str) -> str:
     
     return description.strip()
 
-# ------ Scrape a Luma event page to extract the main image URL ------
-def get_event_image_url(url: str) -> str:
-    if not url:
-        return DEFAULT_EVENT_IMAGE
-
-    try:
-        response = requests.get(url, timeout=30)
-        response.raise_for_status()
-    except requests.RequestException as error:
-        logging.warning("Could not retrieve event image from %s: %s", url, error)
-        return DEFAULT_EVENT_IMAGE
-
-    soup = BeautifulSoup(response.content, "html.parser")
+# ------ Scrape a Luma event page to extract the main image URL and hosts ------
+def get_image_url_from_soup(soup: BeautifulSoup) -> str:
     og_image = soup.find("meta", property="og:image")
     if og_image and og_image.get("content"):
         return og_image["content"]
@@ -196,6 +187,69 @@ def get_event_image_url(url: str) -> str:
         return img_tag["src"]
 
     return DEFAULT_EVENT_IMAGE
+
+
+def get_luma_hosts_from_soup(soup: BeautifulSoup) -> list[str]:
+    """Reads the full host list from the Luma page's Next.js data, without the community itself."""
+    script = soup.find("script", id="__NEXT_DATA__")
+    if not script or not script.string:
+        return []
+
+    try:
+        data = json.loads(script.string)
+        hosts = data["props"]["pageProps"]["initialData"]["data"]["hosts"]
+    except (ValueError, KeyError, TypeError):
+        return []
+
+    if not isinstance(hosts, list):
+        return []
+
+    names = []
+    for host in hosts:
+        name = (host.get("name") or "").strip() if isinstance(host, dict) else ""
+        if name and name.lower() != COMMUNITY_HOST_NAME.lower() and name not in names:
+            names.append(name)
+    return names
+
+
+def get_event_page_details(url: str) -> tuple[str, list[str]]:
+    """Fetches a Luma event page once and returns its image URL and host names."""
+    if not url:
+        return DEFAULT_EVENT_IMAGE, []
+
+    try:
+        response = requests.get(url, timeout=30)
+        response.raise_for_status()
+    except requests.RequestException as error:
+        logging.warning("Could not retrieve event page %s: %s", url, error)
+        return DEFAULT_EVENT_IMAGE, []
+
+    soup = BeautifulSoup(response.content, "html.parser")
+    return get_image_url_from_soup(soup), get_luma_hosts_from_soup(soup)
+
+
+def get_event_image_url(url: str) -> str:
+    return get_event_page_details(url)[0]
+
+
+def split_luma_hosts(names: list[str]) -> tuple[str, str]:
+    """One person is the host; with two or more, the last person is the speaker and the others host."""
+    if not names:
+        return "", ""
+    if len(names) == 1:
+        return names[0], ""
+    return ", ".join(names[:-1]), names[-1]
+
+
+def resolve_hosts_and_speakers(event_desc: str, luma_hosts: list[str]) -> tuple[str, str]:
+    """Explicit Host/Co-host/Speaker lines win; otherwise the Luma page hosts; otherwise the iCal "Hosted by" line."""
+    without_hosted_by = re.sub(r"(?im)^\s*Hosted by\s+.+$", "", event_desc or "")
+    host, speaker = get_hosts_and_speakers(without_hosted_by)
+    if host or speaker:
+        return host, speaker
+    if luma_hosts:
+        return split_luma_hosts(luma_hosts)
+    return get_hosts_and_speakers(event_desc or "")
 
 
 # --- Main logic using a downloaded Luma iCal feed ---
@@ -220,7 +274,6 @@ def get_upcoming_events_from_ical_file(ical_path: str) -> list[WCCEvent]:
         url_match = re.search(r"https?://(?:www\.)?luma\.com/\S+", full_description)
         url = event.url or (url_match.group(0).rstrip(r"\.,;") if url_match else "")
 
-        host, speaker = get_hosts_and_speakers(full_description)
         description_source = re.sub(
             r"(?im)^Get up-to-date information at:\s*https?://\S+\s*$",
             "",
@@ -235,7 +288,8 @@ def get_upcoming_events_from_ical_file(ical_path: str) -> list[WCCEvent]:
         description = get_formatted_event_description(description_source)
         if not description:
             description = f"Join us for {title}."
-        image_url = get_event_image_url(url)
+        image_url, luma_hosts = get_event_page_details(url)
+        host, speaker = resolve_hosts_and_speakers(full_description, luma_hosts)
 
         # Categorize event type
         category_style = "tech-talk"

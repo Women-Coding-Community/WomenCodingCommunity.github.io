@@ -85,6 +85,7 @@ python -m pytest tests/events_import_test.py
 
 **Note:** 
 - The importer merges Luma events into [`events.yml`](../_data/events.yml). Verify that all event details are formatted correctly and manually update if needed.
+- Hosts and speakers: explicit `Host:`, `Co-host:` or `Speaker:` lines in the event description win. Otherwise the importer reads the full host list from the Luma event page (the iCal feed only says "Women Coding Community & N others"), leaves out Women Coding Community, and uses one person as host; with two or more people, the last one is the speaker and the others are the hosts.
 
 ### How to Execute on Windows
 

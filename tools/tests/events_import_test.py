@@ -1,3 +1,4 @@
+import json
 import tempfile
 import os
 import pytest
@@ -13,6 +14,9 @@ from tools.events_import import (
     clean_description,
     get_formatted_event_description,
     get_event_image_url,
+    get_event_page_details,
+    resolve_hosts_and_speakers,
+    split_luma_hosts,
     get_upcoming_events_from_ical_file,
     to_literal_str,
     to_quoted_str,
@@ -112,7 +116,7 @@ END:VCALENDAR
 """
     ical_path = tmp_path / "luma.ics"
     ical_path.write_text(ical_content, encoding="utf-8")
-    monkeypatch.setattr("tools.events_import.get_event_image_url", lambda url: "/event.jpg")
+    monkeypatch.setattr("tools.events_import.get_event_page_details", lambda url: ("/event.jpg", []))
 
     events = get_upcoming_events_from_ical_file(str(ical_path))
 
@@ -221,3 +225,119 @@ def test_events_are_sorted_by_date_after_adding_upcoming():
     all_events = add_upcoming_events_to_existing_events(upcoming, existing)
     assert len(all_events) == 2
     assert all_events[0]['uid'] == 'event-b'  # Event B is earlier than Event A
+
+def luma_page_html(hosts):
+    next_data = json.dumps({"props": {"pageProps": {"initialData": {"data": {"hosts": hosts}}}}})
+    return f"""<html><head>
+        <meta property="og:image" content="https://images.lumacdn.com/event.png">
+    </head><body>
+        <script id="__NEXT_DATA__" type="application/json">{next_data}</script>
+    </body></html>"""
+
+
+def mock_luma_page(monkeypatch, hosts):
+    response = mock.Mock()
+    response.content = luma_page_html(hosts).encode()
+    get = mock.Mock(return_value=response)
+    monkeypatch.setattr(requests, "get", get)
+    return get
+
+
+BOOK_CLUB_HOSTS = [
+    {"name": "Women Coding Community", "linkedin_handle": None},
+    {"name": "Silke Nodwell", "linkedin_handle": "/in/silke-nodwell-763681172"},
+    {"name": "Prabha Venkatesh", "linkedin_handle": "/in/prabha-venkatesh-t"},
+    {"name": "Madhura Chaganty", "linkedin_handle": "/in/madhurachaganty"},
+]
+
+
+def test_get_event_page_details_reads_image_and_hosts_without_community(monkeypatch):
+    get = mock_luma_page(monkeypatch, BOOK_CLUB_HOSTS)
+
+    image, hosts = get_event_page_details("https://luma.com/lb11er6l")
+
+    assert image == "https://images.lumacdn.com/event.png"
+    assert hosts == ["Silke Nodwell", "Prabha Venkatesh", "Madhura Chaganty"]
+    get.assert_called_once()
+
+
+def test_get_event_page_details_without_next_data_returns_no_hosts(monkeypatch):
+    response = mock.Mock()
+    response.content = b'<html><meta property="og:image" content="/x.jpg"></html>'
+    monkeypatch.setattr(requests, "get", mock.Mock(return_value=response))
+
+    assert get_event_page_details("https://luma.com/x") == ("/x.jpg", [])
+
+
+def test_get_event_page_details_with_invalid_next_data_returns_no_hosts(monkeypatch):
+    response = mock.Mock()
+    response.content = b'<html><script id="__NEXT_DATA__">not json</script></html>'
+    monkeypatch.setattr(requests, "get", mock.Mock(return_value=response))
+
+    assert get_event_page_details("https://luma.com/x")[1] == []
+
+
+def test_get_event_page_details_on_request_error_returns_defaults(monkeypatch):
+    monkeypatch.setattr(requests, "get", mock.Mock(side_effect=requests.RequestException("boom")))
+
+    image, hosts = get_event_page_details("https://luma.com/x")
+
+    assert image == "/assets/images/events/default.jpg"
+    assert hosts == []
+
+
+def test_split_luma_hosts():
+    assert split_luma_hosts([]) == ("", "")
+    assert split_luma_hosts(["Alice"]) == ("Alice", "")
+    assert split_luma_hosts(["Alice", "Bob"]) == ("Alice", "Bob")
+    assert split_luma_hosts(["Silke Nodwell", "Prabha Venkatesh", "Madhura Chaganty"]) == (
+        "Silke Nodwell, Prabha Venkatesh",
+        "Madhura Chaganty",
+    )
+
+
+def test_resolve_hosts_and_speakers_prefers_explicit_lines_over_luma_hosts():
+    desc = "Speaker: Jane Doe\nHosted by Women Coding Community & 3 others"
+
+    assert resolve_hosts_and_speakers(desc, ["Alice", "Bob"]) == ("", "Jane Doe")
+    assert resolve_hosts_and_speakers("Host: Carol", ["Alice", "Bob"]) == ("Carol", "")
+
+
+def test_resolve_hosts_and_speakers_uses_luma_hosts_over_hosted_by_line():
+    desc = "Hosted by Women Coding Community & 3 others"
+
+    assert resolve_hosts_and_speakers(desc, ["Sonali Goel", "Adriana Zencke", "Sophia Sussa"]) == (
+        "Sonali Goel, Adriana Zencke",
+        "Sophia Sussa",
+    )
+
+
+def test_resolve_hosts_and_speakers_falls_back_to_hosted_by_line():
+    desc = "Hosted by Women Coding Community & 3 others"
+
+    assert resolve_hosts_and_speakers(desc, []) == ("Women Coding Community & 3 others", "")
+
+
+def test_get_upcoming_events_from_ical_file_uses_luma_page_hosts(tmp_path, monkeypatch):
+    ical_content = """BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Luma//WCC events//EN
+BEGIN:VEVENT
+DTSTART:20270125T190000Z
+DTEND:20270125T200000Z
+UID:evt-book@events.lu.ma
+SUMMARY:Book Club: Foundations for Keeping AI Responsible
+DESCRIPTION:Get up-to-date information at: https://luma.com/lb11er6l\\n\\nHosted by Women Coding Community & 3 others
+END:VEVENT
+END:VCALENDAR
+"""
+    ical_path = tmp_path / "luma.ics"
+    ical_path.write_text(ical_content, encoding="utf-8")
+    get = mock_luma_page(monkeypatch, BOOK_CLUB_HOSTS)
+
+    event = get_upcoming_events_from_ical_file(str(ical_path))[0]
+
+    assert event.host == "Silke Nodwell, Prabha Venkatesh"
+    assert event.speaker == "Madhura Chaganty"
+    assert event.image.path == "https://images.lumacdn.com/event.png"
+    get.assert_called_once()
