@@ -2851,6 +2851,26 @@
     target: _blank
 
 - title: |
+    Java Bootcamp: Vibe Coding with AI Agents & MCP
+  description: |
+    Join us for Java Bootcamp: Vibe Coding with AI Agents & MCP.
+  category_style: tech-talk
+  uid: "evt-A7rB2kZAY5QTo6U@events.lu.ma"
+  category_name: Tech Talk
+  date: THU, MAR 12, 2026
+  expiration: "20260312"
+  host: "Encode Club"
+  speaker: ""
+  time: 07:00 PM GMT
+  image:
+    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/w0/73fbfefc-3dec-4270-ba4b-2db03acd373d.png"
+    alt: WCC event image
+  link:
+    path: https://luma.com/yk3zfodr
+    title: View event
+    target: _target
+
+- title: |
     Java Bootcamp: The Grand Finale Hack Hour
   description: |
     The Women Coding Community (WCC) is wrapping up our Java Fullstack Bootcamp with a high-energy, hands-on Hack Hour session.
@@ -3384,16 +3404,34 @@
   category_name: Tech Talk
   date: MON, NOV 30, 2026
   expiration: "20261130"
-  host: "Sonali Goel, Adriana Zencke, and Sophia Sussa"
-  speaker: ""
+  host: "Sonali Goel, Adriana Zencke"
+  speaker: "Sophia Sussa"
   time: 08:00 PM GMT
   image:
     path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p3/f57118cb-40b4-464d-bfcb-e863c25375f7.png"
     alt: WCC event image
   link:
-    path: https://youtu.be/auKT-lky9g0
-    title: Watch recording
-    target: _blank
+    path: https://luma.com/iripdumd
+    title: View event
+    target: _target
+
+- title: Loop Engineering
+  description: Join us for Loop Engineering.
+  category_style: tech-talk
+  uid: "evt-3cVMf7w3gQnDqKp@events.lu.ma"
+  category_name: Tech Talk
+  date: TUE, DEC 15, 2026
+  expiration: "20261215"
+  host: "Sonika Janagill"
+  speaker: "Rajani Rao"
+  time: 07:00 PM GMT
+  image:
+    path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/da/b64db866-3b57-483d-8a98-1759cf14db10.png"
+    alt: WCC event image
+  link:
+    path: https://luma.com/aafcep34
+    title: View event
+    target: _target
 
 - title: |
     Book Club: Foundations for Keeping AI Responsible
@@ -3405,7 +3443,7 @@
   date: MON, JAN 25, 2027
   expiration: "20270125"
   host: "Silke Nodwell, Prabha Venkatesh"
-  speaker: "Madhura Chaganty"
+  speaker: "Madhura C"
   time: 07:00 PM GMT
   image:
     path: "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/h0/4852d3df-575b-42e5-b7ca-c60ada15e9f1.png"
